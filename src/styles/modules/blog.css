@@ -1,0 +1,81 @@
+/* Blog Post — src/modules/blog/blog-post.tsx */
+
+.blog-post__title {
+  @apply max-w-2xl;
+  /* h2 typographic scale — inlined because text-h2 is a CSS class, not a @utility */
+  font-size: 2.125rem;
+  line-height: 122%;
+  letter-spacing: -0.34px;
+  @media (min-width: 768px) {
+    font-size: 2.75rem;
+    line-height: 116%;
+    letter-spacing: -0.44px;
+  }
+  @media (min-width: 1024px) {
+    font-size: 3.125rem;
+    line-height: 112%;
+    letter-spacing: -0.5px;
+  }
+}
+
+.blog-post__description {
+  @apply text-sm max-w-xl;
+}
+
+.blog-post__meta {
+  @apply text-sm;
+}
+
+.blog-post__byline {
+  @apply flex justify-start items-center pt-7;
+}
+
+.blog-post__avatar {
+  @apply w-10 h-10 bg-alt rounded-full;
+}
+
+.blog-post__byline-text {
+  @apply ml-4 text-left caption;
+}
+
+.blog-post__byline-role {
+  @apply eyebrow-sm opacity-70;
+}
+
+.blog-post__article {
+  @apply relative z-10 bg-canvas grid grid-cols-1 lg:grid-cols-[320px_1fr] lg:gap-x-20 xl:gap-x-40 gap-y-10 lg:gap-y-16 py-10 lg:py-16 border-t inner-padding;
+}
+
+.blog-post__sidebar {
+  @apply h-fit sticky z-40;
+}
+
+.blog-post__content {
+  @apply w-full min-w-0;
+}
+
+/* Blog Grid — src/modules/blog/blog-grid.tsx */
+
+.blog-grid__toolbar {
+  @apply flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 pb-6;
+}
+
+.blog-grid__tags {
+  @apply flex gap-2 overflow-x-auto lg:flex-wrap flex-nowrap [scrollbar-width:none] [&::-webkit-scrollbar]:hidden;
+}
+
+.blog-grid__search {
+  @apply relative shrink-0 lg:ml-auto;
+}
+
+.blog-grid__search-icon {
+  @apply absolute left-2 opacity-50 pointer-events-none top-1/2 -translate-y-1/2 dark:invert;
+}
+
+.blog-grid__search-input {
+  @apply border pl-8;
+}
+
+.dark .blog-grid__search:focus-within .blog-grid__search-input {
+  @apply bg-canvas;
+}

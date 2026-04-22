@@ -1,0 +1,13 @@
+/* ================================================================
+   Buttons & Badges
+   Base button typography: Supply font, uppercase, eyebrow-sm scale
+   ================================================================ */
+
+button {
+  font-size: 0.84375rem;
+  font-weight: 400;
+  font-family: "Supply";
+  line-height: 92%;
+  letter-spacing: -1.08px;
+  @apply uppercase;
+}

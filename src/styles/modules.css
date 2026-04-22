@@ -1,0 +1,20 @@
+/* ================================================================
+   MODULES — BEM classes for module-specific styling.
+   Split by domain. Each file maps to a folder in src/modules/.
+   ================================================================ */
+
+/* Shared */
+.module__spacing-top {
+  @apply pt-10 lg:pt-12;
+}
+
+/* Domain files */
+@import "./modules/about.css";
+@import "./modules/blog.css";
+@import "./modules/case-study.css";
+@import "./modules/cta.css";
+@import "./modules/features.css";
+@import "./modules/forms.css";
+@import "./modules/heros.css";
+@import "./modules/pricing.css";
+@import "./modules/showcase.css";

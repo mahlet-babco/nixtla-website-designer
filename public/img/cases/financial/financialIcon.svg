@@ -1,0 +1,25 @@
+<svg width="109" height="109" viewBox="0 0 109 109" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-8.8" y="-8.8" width="126.15" height="126.15"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(4.4px);clip-path:url(#bgblur_0_7092_1530_clip_path);height:100%;width:100%"></div></foreignObject><g data-figma-bg-blur-radius="8.8">
+<rect x="0.274902" y="0.274902" width="108" height="108" fill="white"/>
+<rect x="0.274902" y="0.274902" width="108" height="108" stroke="white" stroke-width="0.55"/>
+<rect x="28.564" y="52.7085" width="7" height="24" rx="3.5" stroke="#222121" stroke-width="1.5"/>
+<path d="M32.0991 52.5982V47.1553" stroke="#222121" stroke-width="1.5"/>
+<path d="M32.0991 82.4049V76.9619" stroke="#222121" stroke-width="1.5"/>
+<rect x="45.564" y="59.7085" width="7" height="25" rx="3.5" stroke="#222121" stroke-width="1.5"/>
+<path d="M49.2046 60.1148V54.6719" stroke="#222121" stroke-width="1.5"/>
+<path d="M49.2046 89.9215V84.4785" stroke="#222121" stroke-width="1.5"/>
+<rect x="56.564" y="39.7083" width="7" height="25" rx="3.5" stroke="#222121" stroke-width="1.5"/>
+<path d="M60.0913 39.8978V34.4548" stroke="#222121" stroke-width="1.5"/>
+<path d="M60.0913 69.7044V64.2615" stroke="#222121" stroke-width="1.5"/>
+<rect x="69.564" y="45.7087" width="7" height="25" rx="3.5" stroke="#222121" stroke-width="1.5"/>
+<path d="M73.0483 46.1185V40.6755" stroke="#222121" stroke-width="1.5"/>
+<path d="M73.0483 75.9254V70.4824" stroke="#222121" stroke-width="1.5"/>
+<rect x="80.564" y="26.7085" width="6" height="25" rx="3" stroke="#222121" stroke-width="1.5"/>
+<path d="M83.9351 26.9388V21.4958" stroke="#222121" stroke-width="1.5"/>
+<path d="M83.9351 56.7454V51.3025" stroke="#222121" stroke-width="1.5"/>
+<path d="M14.4741 84.4785L28.4703 67.6313M35.7275 65.817L45.5766 72.2967M52.5649 66.7087L56.5649 57.2087M63.7198 53.376L69.4219 57.523M76.6792 51.5617L80.5649 45.2087M86.4741 35.9958L93.4741 25.9958" stroke="#222121" stroke-width="1.5"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_7092_1530_clip_path" transform="translate(8.8 8.8)"><rect x="0.274902" y="0.274902" width="108" height="108"/>
+</clipPath></defs>
+</svg>

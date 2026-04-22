@@ -1,0 +1,102 @@
+/* Showcase Community — src/modules/showcase/showcase-community.tsx */
+
+.showcase-community__marquee {
+  @apply pt-10 lg:pt-12 full-bleed;
+}
+
+.showcase-community__logo {
+  @apply flex items-center justify-center w-[250px] h-[120px] border-r border-border;
+}
+
+/* Showcase Customers — src/modules/showcase/showcase-customers.tsx */
+
+.showcase-customers__carousel {
+  @apply full-bleed border-t border-border mt-10 lg:mt-12;
+}
+
+.showcase-customers__logo-card {
+  @apply relative flex flex-col items-center justify-center border-r border-b border-border w-[250px] h-[120px];
+}
+
+.showcase-customers__logo-link {
+  @apply relative flex flex-col items-center justify-between border-r border-b border-border cursor-pointer hover:bg-hover transition-colors overflow-hidden w-[250px] h-[120px];
+}
+
+.showcase-customers__logo-image {
+  @apply object-contain grayscale brightness-[0.2] dark:invert dark:brightness-50 dark:grayscale;
+}
+
+.showcase-customers__logo-image--interactive {
+  @apply transition-opacity;
+  :is(.group:hover, .group:focus-visible) & {
+    opacity: 0.5;
+  }
+}
+
+.showcase-customers__explore-label {
+  @apply w-full border-t border-border px-4 py-2 text-center eyebrow-sm;
+}
+
+/* Showcase Demos — src/modules/showcase/showcase-demos.tsx */
+
+.showcase-demos__header {
+  @apply flex items-end justify-between;
+}
+
+.showcase-demos__carousel {
+  @apply full-bleed pt-10 lg:pt-12;
+}
+
+.showcase-demos__grid {
+  @apply full-bleed grid grid-cols-1 lg:grid-cols-2 pt-10 lg:pt-12;
+}
+
+.showcase-demos__card {
+  @apply relative flex flex-col justify-between h-full bg-cover bg-center bg-no-repeat inner-padding overflow-hidden;
+}
+
+.showcase-demos__card-header {
+  @apply flex flex-col items-start gap-7.5 py-10 lg:pt-12;
+}
+
+.showcase-demos__card-title {
+  @apply text-canvas dark:text-alt text-left;
+}
+
+.showcase-demos__card-action {
+  @apply inline-flex items-center px-8 py-2 text-sm bg-canvas eyebrow;
+}
+
+/* Showcase Flow — src/modules/showcase/showcase-flow.tsx */
+
+.showcase-flow__wrapper {
+  @apply border-y border-border full-bleed inner-padding flex items-center justify-center;
+}
+
+/* Showcase Models — src/modules/showcase/showcase-models.tsx */
+
+.showcase-models__lanes-wrapper {
+  @apply pt-10 lg:pt-30;
+}
+
+.showcase-models__lanes {
+  @apply flex flex-col border-b border-border;
+}
+
+.showcase-models__lane-label {
+  @apply absolute border-l border-r border-border h-16 px-3 top-0 w-48 whitespace-nowrap z-10 leading-16 eyebrow bg-canvas flex items-center justify-start;
+}
+
+.showcase-models__actions {
+  @apply flex flex-wrap gap-4 items-center justify-center md:justify-end pt-6 pb-10 lg:pb-20;
+}
+
+.showcase-models__divider {
+  @apply full-bleed border-b border-border;
+}
+
+/* Showcase Testimonials — src/modules/showcase/showcase-testimonials.tsx */
+
+.showcase-testimonials__container {
+  @apply container max-w-5xl mx-auto pb-10 lg:pb-16;
+}

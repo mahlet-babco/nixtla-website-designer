@@ -1,0 +1,21 @@
+/* About Company — src/modules/about/about-company.tsx */
+
+.about-company__grid {
+  @apply grid grid-cols-1 gap-10 lg:grid-cols-2 md:gap-16 lg:gap-3;
+}
+
+.about-company__paragraphs {
+  @apply flex flex-col gap-6;
+}
+
+.about-company__body {
+  @apply text-sm;
+}
+
+.about-company__images {
+  @apply gap-1 mt-10 md:mt-13 lg:mt-16 xl:mt-20;
+}
+
+.about-company__image-cell {
+  @apply overflow-hidden relative aspect-square;
+}

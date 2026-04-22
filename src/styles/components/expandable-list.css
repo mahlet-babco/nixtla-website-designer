@@ -1,0 +1,65 @@
+/* ================================================================
+   Expandable List
+   src/shared/components/expandable-list/expandable-list.tsx
+   ================================================================ */
+
+.expandable-list__item {
+  @apply inner-padding border-t border-border relative last:border-b;
+}
+
+.expandable-list__hover {
+  @apply absolute inset-0 bg-hover-accent opacity-0 transition-opacity duration-300;
+}
+
+.expandable-list__item:hover > .expandable-list__hover {
+  @apply opacity-100;
+}
+
+.expandable-list__trigger {
+  @apply w-full py-8 flex items-center justify-between relative cursor-pointer;
+}
+
+.expandable-list__trigger-left {
+  @apply flex items-center gap-6;
+}
+
+.expandable-list__trigger-icon {
+  @apply flex items-center justify-center w-8 h-8;
+}
+
+.expandable-list__content {
+  @apply overflow-hidden relative;
+}
+
+.expandable-list__content-inner {
+  @apply pb-8;
+}
+
+.expandable-list__content-layout {
+  @apply flex flex-col lg:flex-row justify-between gap-8;
+}
+
+.expandable-list__content-text {
+  @apply space-y-6 max-w-xl;
+}
+
+.expandable-list__badges {
+  @apply flex flex-wrap gap-2 content-start;
+}
+
+/* Element typography */
+.expandable-list__result {
+  @apply text-md font-medium font-dot-gothic;
+}
+
+.expandable-list__title {
+  @apply text-lg font-sans font-medium;
+}
+
+.expandable-list__subtitle {
+  @apply text-md font-sans font-medium;
+}
+
+.expandable-list__body {
+  @apply text-sm;
+}

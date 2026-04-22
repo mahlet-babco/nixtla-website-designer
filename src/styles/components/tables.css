@@ -1,0 +1,49 @@
+/* ================================================================
+   Tables
+   Global table styles — blog, industries, dashboard.
+   First column left-aligned, rest right-aligned.
+   Wrapped in @layer base so Tailwind utilities can override.
+   ================================================================ */
+
+@layer base {
+  .table-scroll-wrapper {
+    width: 100%;
+    overflow-x: auto;
+  }
+  table {
+    width: 100%;
+    max-width: 100%;
+    display: table;
+    font-size: 0.84375rem;
+  }
+  table tr {
+    border-bottom: 1px solid var(--border);
+  }
+  table th {
+    padding: 0.75rem 2rem 0.75rem 0;
+    text-align: right;
+    background-color: var(--canvas);
+    vertical-align: middle;
+    white-space: nowrap;
+    font-size: 0.84375rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    font-family: "Supply";
+    font-stretch: expanded;
+    line-height: 92%;
+    letter-spacing: -1.08px;
+  }
+  table th:first-child {
+    text-align: left;
+  }
+  table td {
+    padding: 0.75rem 2rem 0.75rem 0;
+    text-align: right;
+    white-space: nowrap;
+    font-size: 0.84375rem;
+    font-weight: 400;
+  }
+  table td:first-child {
+    text-align: left;
+  }
+}

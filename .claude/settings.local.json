@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun run:*)",
+      "Bash(xargs ls:*)",
+      "Bash(identify /Users/mahletslaptop/Desktop/nixtla-website-designer/public/img/backgrounds/bg-carousel-1.webp)",
+      "Bash(ls -lh /Users/mahletslaptop/Desktop/nixtla-website-designer/public/img/backgrounds/bg-carousel-*.webp)",
+      "Bash(grep -rn signOut /Users/mahletslaptop/Desktop/nixtla-website-designer/src/shared/lib/supabase/ --include=*.ts --include=*.tsx)",
+      "Bash(sips -g pixelWidth -g pixelHeight /Users/mahletslaptop/Desktop/nixtla-website-designer/public/img/backgrounds/bg-carousel-3.webp /Users/mahletslaptop/Desktop/nixtla-website-designer/public/img/backgrounds/bg-video-1.webp /Users/mahletslaptop/Desktop/nixtla-website-designer/public/img/backgrounds/bg-newsletter.webp /Users/mahletslaptop/Desktop/nixtla-website-designer/public/img/backgrounds/bg-compliance.webp)",
+      "Bash(sips -g pixelWidth -g pixelHeight /Users/mahletslaptop/Desktop/nixtla-website-designer/public/img/backgrounds/bg-01.webp /Users/mahletslaptop/Desktop/nixtla-website-designer/public/img/backgrounds/bg-02.webp /Users/mahletslaptop/Desktop/nixtla-website-designer/public/img/backgrounds/bg-15.webp /Users/mahletslaptop/Desktop/nixtla-website-designer/public/img/backgrounds/bg-10.webp)",
+      "Bash(sips -g pixelWidth -g pixelHeight /Users/mahletslaptop/Desktop/nixtla-website-designer/public/img/backgrounds/bg-carousel-3.webp)"
+    ]
+  }
+}

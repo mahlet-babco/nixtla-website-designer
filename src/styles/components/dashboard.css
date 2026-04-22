@@ -1,0 +1,47 @@
+/* ================================================================
+   Dashboard & Admin
+   Utility classes used by dashboard pages, admin panels,
+   and analytics components.
+   ================================================================ */
+
+@utility heading-card {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+@utility card-header-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.5rem;
+}
+
+@utility analytics-card {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background-color: var(--canvas);
+  padding: 1rem;
+}
+
+@utility empty-state {
+  display: flex;
+  min-height: 60vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+@utility empty-state-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed var(--border);
+  padding: 3rem;
+  text-align: center;
+}

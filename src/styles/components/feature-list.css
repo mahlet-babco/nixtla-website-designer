@@ -1,0 +1,59 @@
+/* ================================================================
+   Feature List
+   src/shared/components/feature-list/feature-list.tsx
+   ================================================================ */
+
+/* Root variant modifiers */
+.feature-list--outcomes {
+  @apply grid-cols-1 border-y border-border divide-y divide-border;
+}
+
+.feature-list--inline {
+  @apply flex flex-col md:flex-row xl:flex-col border-y border-border xl:border-y-0 xl:divide-y xl:divide-border;
+}
+
+.feature-list__media {
+  @apply grid grid-cols-1 xl:grid-cols-[auto_1fr] xl:border-y xl:border-border;
+}
+
+/* Item variants */
+.feature-item {
+  @apply flex gap-6 py-10 lg:py-7 inner-padding border-b border-border first:border-t md:[&:nth-child(2)]:border-t;
+}
+
+.feature-item--outcomes {
+  @apply w-full flex flex-col gap-8 md:gap-0 md:flex-row py-8 md:py-10 lg:pt-8 lg:pb-16 inner-padding;
+}
+
+.feature-item--outcomes .feature-item__row {
+  @apply w-full flex flex-row gap-3 md:gap-12;
+}
+
+.feature-item--outcomes .feature-item__bullets {
+  @apply w-full flex flex-col gap-3;
+}
+
+.feature-item--inline {
+  @apply flex flex-col xl:flex-row items-start gap-6 p-10 xl:gap-10 xl:pt-7.5 xl:pb-30 inner-padding flex-1;
+}
+
+.feature-item--inline .feature-list__title {
+  @apply w-full lg:w-[300px] shrink-0;
+}
+
+/* Element typography */
+.feature-list__result {
+  @apply text-md font-medium font-dot-gothic;
+}
+
+.feature-list__title {
+  @apply text-md font-medium;
+}
+
+.feature-list__body {
+  @apply text-sm pt-6;
+}
+
+.feature-list__bullet {
+  @apply text-sm;
+}

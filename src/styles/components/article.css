@@ -1,0 +1,114 @@
+/* ================================================================
+   Article & Blog Content
+   src/shared/components/blog/ + article-content rich-text container
+   ================================================================ */
+
+.blog-post img {
+  border-radius: 0;
+  margin: 20px auto;
+}
+.blog-post code {
+  border-radius: 0;
+  border: 1px solid var(--border);
+  margin: 20px 0;
+}
+.blog-post table {
+  border-radius: 0;
+  border: 1px solid var(--border);
+  margin: 20px 0;
+}
+
+.article-content {
+  @apply flex flex-col gap-5;
+}
+.article-content img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.article-content > * {
+  margin-bottom: 1.5rem;
+}
+
+/* Inline code */
+.article-content code {
+  padding: 0.125rem 0.5rem;
+  font-family: var(
+    --default-mono-font-family,
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Monaco,
+    Consolas,
+    "Liberation Mono",
+    "Courier New",
+    monospace
+  );
+  font-size: 0.84375rem;
+  font-weight: 300;
+  font-feature-settings: var(--default-mono-font-feature-settings, normal);
+  font-variation-settings: var(--default-mono-font-variation-settings, normal);
+  background-color: var(--canvas);
+}
+
+/* Code blocks */
+.article-content pre {
+  overflow-x: auto;
+  max-width: 100%;
+  padding: 1rem 1.25rem;
+  background-color: var(--canvas);
+  border: 1px solid var(--border);
+  position: relative;
+}
+
+/* Copy-to-clipboard button */
+.article-content pre .copy-code-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 6px;
+  border: 1px solid var(--border);
+  background-color: var(--canvas);
+  color: var(--ink);
+  opacity: 0;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+  line-height: 0;
+}
+.article-content pre:hover .copy-code-btn {
+  opacity: 0.6;
+}
+.article-content pre .copy-code-btn:hover {
+  opacity: 1;
+}
+
+/* Lists */
+.article-content ul,
+.article-content ol {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.article-content li {
+  @apply ml-4;
+}
+.article-content li::marker {
+  content: "• ";
+}
+
+/* Links */
+.article-content a {
+  color: var(--info);
+}
+.article-content a:hover {
+  @apply opacity-70;
+}
+.dark .article-content a {
+  color: var(--info);
+}
+
+/* Heading scroll-margin */
+.article-content h2,
+.article-content h3 {
+  scroll-margin-top: calc(var(--header-offset) + 0.5rem);
+}

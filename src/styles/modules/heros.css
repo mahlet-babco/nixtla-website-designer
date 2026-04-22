@@ -1,0 +1,99 @@
+/* Hero Company — src/modules/heros/hero-company.tsx */
+
+.hero-company__wrapper {
+  @apply flex flex-col gap-0 justify-center w-full z-20 transform;
+}
+
+.hero-company__stats {
+  @apply flex gap-10 eyebrow-sm;
+}
+
+.hero-company__title {
+  @apply py-6 md:max-w-xl;
+  /* h2 typographic scale — inlined because text-h2 is a CSS class, not a @utility */
+  font-size: 2.125rem;
+  line-height: 122%;
+  letter-spacing: -0.34px;
+  @media (min-width: 768px) {
+    font-size: 2.75rem;
+    line-height: 116%;
+    letter-spacing: -0.44px;
+  }
+  @media (min-width: 1024px) {
+    font-size: 3.125rem;
+    line-height: 112%;
+    letter-spacing: -0.5px;
+  }
+}
+
+.hero-company__description {
+  @apply text-sm md:max-w-md;
+}
+
+/* Hero Ecosystem — src/modules/heros/hero-ecosystem.tsx */
+
+.hero-ecosystem__grid {
+  @apply grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-44 justify-between;
+}
+
+.hero-ecosystem__actions {
+  @apply flex flex-wrap gap-4 items-center pt-10;
+}
+
+.hero-ecosystem__stats {
+  @apply flex flex-1 flex-col justify-center relative gap-6;
+}
+
+.hero-ecosystem__stat-item {
+  @apply flex items-center gap-3 lg:gap-5;
+}
+
+.hero-ecosystem__stat-value {
+  @apply text-lg font-dot-gothic;
+}
+
+.hero-ecosystem__stat-body {
+  @apply text-sm pt-4;
+}
+
+/* Hero Fixed — src/modules/heros/hero-fixed.tsx */
+
+.hero-fixed__header {
+  @apply fixed left-0 right-0 z-0;
+  top: var(--header-offset);
+}
+
+.hero-fixed__content {
+  @apply flex flex-col justify-center gap-7;
+}
+
+/* Hero Main — src/modules/heros/hero-main.tsx */
+
+.hero-main__wrapper {
+  @apply flex flex-col items-center md:items-start justify-center relative text-center z-10;
+}
+
+.hero-main__stats {
+  @apply flex gap-6 eyebrow;
+}
+
+.hero-main__title {
+  @apply pt-8 lg:pt-10 text-center md:text-left pb-8 md:pb-10 lg:pb-14;
+}
+
+.hero-main__visual {
+  @apply full-bleed bg-cover bg-center bg-no-repeat relative;
+  background-image: url("/img/backgrounds/bg-chat.webp");
+}
+
+.hero-main__grid {
+  @apply w-full h-[240px] lg:h-[500px];
+}
+
+.hero-main__chat {
+  @apply flex-1 min-h-0 min-w-0 overflow-hidden;
+}
+
+.hero-main__awards {
+  @apply w-full inner-padding py-0 lg:py-8 text-white;
+}

@@ -1,0 +1,18 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/rate-limit-revert",
+      "schedule": "0 0 * * *"
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/docs",
+      "destination": "https://nixtla-enterprise.mintlify.dev/docs/introduction/introduction"
+    },
+    {
+      "source": "/docs/:match*",
+      "destination": "https://nixtla-enterprise.mintlify.dev/docs/:match*"
+    }
+  ]
+}

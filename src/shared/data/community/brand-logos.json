@@ -1,0 +1,2033 @@
+{
+  "lyft.com": {
+    "name": "Lyft",
+    "light": "https://media.brand.dev/4045de67-a6fd-4b53-ac9a-2f613efeeec9.png",
+    "dark": "https://media.brand.dev/4045de67-a6fd-4b53-ac9a-2f613efeeec9.png",
+    "icon": "https://media.brand.dev/4045de67-a6fd-4b53-ac9a-2f613efeeec9.png",
+    "title": "Lyft",
+    "description": "Lyft is a ridesharing company that operates a peer-to-peer marketplace for on-demand transportation in the US and Canada. It connects drivers with riders through its mobile app, offering various mobility options including car rentals, bike and scooter sharing, and public transit integration. Lyft also provides enterprise transportation solutions and subscription plans, driven by its purpose to serve and connect communities.",
+    "slogan": "lyft laugh love",
+    "primaryColor": "#eb0b8b",
+    "colors": [
+      {
+        "hex": "#eb0b8b",
+        "name": "Fabulous Fuchsia"
+      },
+      {
+        "hex": "#fc05d8",
+        "name": "Fuchsia Flame"
+      },
+      {
+        "hex": "#fc5be6",
+        "name": "Candy Pink"
+      }
+    ],
+    "industry": "Automotive & Transportation",
+    "website": "https://lyft.com",
+    "socials": {
+      "x": "https://x.com/lyft",
+      "facebook": "https://facebook.com/lyft",
+      "instagram": "https://instagram.com/lyft",
+      "linkedin": "https://linkedin.com/company/lyft",
+      "crunchbase": "https://crunchbase.com/organization/lyft"
+    }
+  },
+  "microsoft.com": {
+    "name": "Microsoft",
+    "light": "https://media.brand.dev/1fb99688-e4b6-4602-bf1c-26d8b89d526d.png",
+    "dark": "https://media.brand.dev/1fb99688-e4b6-4602-bf1c-26d8b89d526d.png",
+    "icon": "https://media.brand.dev/1fb99688-e4b6-4602-bf1c-26d8b89d526d.png",
+    "title": "Microsoft Corporation",
+    "description": "Microsoft is a leading software corporation known for its comprehensive suite of software products and services. The company specializes in developing, manufacturing, licensing, supporting, and selling innovative technological solutions that cater to both individual users and businesses. Renowned for its Windows operating system and Office productivity suite, Microsoft continually expands its offerings to include cloud services, enterprise solutions, and artificial intelligence applications. By leveraging cutting-edge technology and a commitment to customer support, Microsoft empowers consumers and organizations worldwide to maximize their productivity and enhance their digital experiences.",
+    "slogan": null,
+    "primaryColor": "#04a4ec",
+    "colors": [
+      {
+        "hex": "#04a4ec",
+        "name": "Vivid Cerulean"
+      },
+      {
+        "hex": "#d1960e",
+        "name": "Australien"
+      },
+      {
+        "hex": "#fc5c2c",
+        "name": "Nasturtium"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://microsoft.com",
+    "socials": {
+      "facebook": "https://facebook.com/microsoft",
+      "x": "https://x.com/microsoft",
+      "linkedin": "https://linkedin.com/company/microsoft",
+      "crunchbase": "https://crunchbase.com/organization/microsoft"
+    }
+  },
+  "amazon.com": {
+    "name": "Amazon",
+    "light": "https://media.brand.dev/71bd0274-18ed-4fbf-b855-480ea2438b1b.png",
+    "dark": "https://media.brand.dev/71bd0274-18ed-4fbf-b855-480ea2438b1b.png",
+    "icon": "https://media.brand.dev/71bd0274-18ed-4fbf-b855-480ea2438b1b.png",
+    "title": "Amazon",
+    "description": "Amazon is a leading technology company specializing in e-commerce, cloud computing, digital streaming, and artificial intelligence. Known for its commitment to customer satisfaction and innovation, Amazon operates with the motto 'Delivering smiles one box at a time.' The company offers a vast selection of products ranging from everyday essentials to fashionable items, electronics, and entertainment options. With services like Amazon Prime, customers can enjoy free shipping on millions of items alongside exclusive access to shopping deals and digital content. Dedicated to enhancing convenience, Amazon also provides support through @AmazonHelp and keeps users updated with the latest news via @AmazonNews.",
+    "slogan": "Delivering smiles one box at a time",
+    "primaryColor": "#000000",
+    "colors": [
+      {
+        "hex": "#fc9304",
+        "name": "Tangerine"
+      },
+      {
+        "hex": "#f46404",
+        "name": "Royal Flycatcher Crest"
+      },
+      {
+        "hex": "#fcb47c",
+        "name": "Go Go Mango"
+      }
+    ],
+    "industry": "Retail & E-commerce",
+    "website": "https://amazon.com",
+    "socials": {
+      "facebook": "https://facebook.com/amazon",
+      "x": "https://x.com/amazon",
+      "linkedin": "https://linkedin.com/company/amazon",
+      "crunchbase": "https://crunchbase.com/organization/amazon"
+    }
+  },
+  "aws.amazon.com": {
+    "name": "AWS",
+    "light": "https://media.brand.dev/59601a32-661e-42a4-a976-9a271f46a922.jpg",
+    "dark": "https://media.brand.dev/bc73f855-c1d9-46d1-bc2c-3518dabaf70e.png",
+    "icon": "https://media.brand.dev/59601a32-661e-42a4-a976-9a271f46a922.jpg",
+    "title": "Amazon Web Services",
+    "description": "Amazon Web Services (AWS) is a cloud computing platform that provides a suite of services to businesses, allowing them to leverage scalable, reliable, and cost-effective infrastructure. Launched in 2006, AWS offers a range of benefits, including reduced capital expenses, increased flexibility, and faster deployment of resources. With a global presence and data centers in multiple locations, AWS enables businesses to access a highly reliable and secure platform, supporting their growth and innovation.",
+    "slogan": "Reliable, scalable, low-cost cloud computing for any business, anywhere.",
+    "primaryColor": "#848c8c",
+    "colors": [
+      {
+        "hex": "#848c8c",
+        "name": "Monument"
+      },
+      {
+        "hex": "#151d25",
+        "name": "Coarse Wool"
+      },
+      {
+        "hex": "#d4d6d8",
+        "name": "December Sky"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://aws.amazon.com",
+    "socials": {
+      "facebook": "https://facebook.com/amazonwebservices",
+      "instagram": "https://instagram.com/amazonwebservices",
+      "linkedin": "https://linkedin.com/company/amazon-web-services",
+      "x": "https://x.com/awscloud",
+      "youtube": "https://youtube.com/user/amazonwebservices/cloud"
+    }
+  },
+  "ford.com": {
+    "name": "Ford",
+    "light": "https://media.brand.dev/53c25ca1-2012-4708-a0bf-4a1920f879fa.png",
+    "dark": "https://media.brand.dev/53c25ca1-2012-4708-a0bf-4a1920f879fa.png",
+    "icon": "https://media.brand.dev/53c25ca1-2012-4708-a0bf-4a1920f879fa.png",
+    "title": "Ford Motor Company",
+    "description": "Ford Motor Company is a global automotive manufacturer that designs, produces, and distributes a wide range of vehicles, including Ford trucks, commercial cars, and Lincoln luxury vehicles. The company operates through various segments and provides financing and leasing options to customers, as well as wholesale loans to dealerships. Founded in 1903 and headquartered in Dearborn, Michigan, Ford is committed to building innovative vehicles that meet the needs of its customers.",
+    "slogan": null,
+    "primaryColor": "#2e5a8f",
+    "colors": [
+      {
+        "hex": "#2e5a8f",
+        "name": "B’dazzled Blue"
+      },
+      {
+        "hex": "#6cb7e5",
+        "name": "Norfolk Sky"
+      },
+      {
+        "hex": "#cfd5dc",
+        "name": "Satin White"
+      }
+    ],
+    "industry": "Automotive & Transportation",
+    "website": "https://ford.com",
+    "socials": {
+      "tiktok": "https://tiktok.com/@ford",
+      "facebook": "https://facebook.com/ford",
+      "x": "https://x.com/ford",
+      "linkedin": "https://linkedin.com/company/ford-motor-company",
+      "crunchbase": "https://crunchbase.com/organization/ford",
+      "instagram": "https://instagram.com/ford",
+      "youtube": "https://youtube.com/user/ford"
+    }
+  },
+  "h2o.ai": {
+    "name": "H2O",
+    "light": "https://media.brand.dev/6ee1e058-a55c-4cfa-bc8d-46468c461245.png",
+    "dark": "https://media.brand.dev/6ee1e058-a55c-4cfa-bc8d-46468c461245.png",
+    "icon": "https://media.brand.dev/6ee1e058-a55c-4cfa-bc8d-46468c461245.png",
+    "title": "H2O",
+    "description": "H2O.ai is a leading AI company that provides a platform for building and deploying AI applications. With a focus on democratizing AI, H2O.ai offers a range of solutions for enterprises and organizations to develop and implement AI-powered projects. The company's products and services enable businesses to harness the power of AI, driving innovation and improvement in various industries.",
+    "slogan": "Democratizing AI for All",
+    "primaryColor": "#faca24",
+    "colors": [
+      {
+        "hex": "#faca24",
+        "name": "Pot of Gold"
+      },
+      {
+        "hex": "#7e641c",
+        "name": "Brazen Brass"
+      },
+      {
+        "hex": "#2d2c27",
+        "name": "Marshland"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://h2o.ai",
+    "socials": {
+      "facebook": "https://facebook.com/pages/h2oai/667149513416696",
+      "x": "https://x.com/h2oai",
+      "linkedin": "https://linkedin.com/company/h2oai",
+      "instagram": "https://instagram.com/h2o.ai",
+      "youtube": "https://youtube.com/user/0xdata"
+    }
+  },
+  "openbb.co": {
+    "name": "OpenBB",
+    "light": "https://media.brand.dev/d130c8a9-be0d-4352-aea3-eed9c5271ba0.svg",
+    "dark": "https://media.brand.dev/d130c8a9-be0d-4352-aea3-eed9c5271ba0.svg",
+    "icon": "https://media.brand.dev/786ef140-95b0-4c22-867a-2951a64e1b8f.png",
+    "title": "OpenBB",
+    "description": "OpenBB is a company that develops an AI-powered research and analytics platform, aiming to make research more effective, powerful, and accessible to everyone.",
+    "slogan": "Build your AI-powered research workspace for smarter, faster financial insights.",
+    "primaryColor": "#747474",
+    "colors": [
+      {
+        "hex": "#747474",
+        "name": "Bank Vault"
+      },
+      {
+        "hex": "#050505",
+        "name": "Black Metal"
+      },
+      {
+        "hex": "#d0d0d0",
+        "name": "Ancestral Water"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://openbb.co",
+    "socials": {
+      "x": "https://x.com/openbb_finance",
+      "linkedin": "https://linkedin.com/company/openbb-finance",
+      "youtube": "https://youtube.com/channel/ucaefex-w16iuxrshlm1ywbq"
+    }
+  },
+  "zalando.com": {
+    "name": "Zalando",
+    "light": "https://media.brand.dev/621a8602-4874-4a05-89d3-09c40641ed3f.svg",
+    "dark": "https://media.brand.dev/870bd8fc-a2c0-4288-9c74-43c84996b393.svg",
+    "icon": "https://media.brand.dev/1e7f225a-bfd9-44d8-ad9b-7f9849bbdc70.png",
+    "title": "Zalando",
+    "description": "Our company is an online fashion retailer offering the latest styles and trends in clothing and footwear. We provide a vast selection of products from over 1,900 brands, with new arrivals daily. We strive to make online shopping convenient, with benefits such as free delivery and returns on most orders, allowing customers to shop with ease and confidence.",
+    "slogan": "Shop the latest fashion & shoes online",
+    "primaryColor": "#ffffff",
+    "colors": [
+      {
+        "hex": "#fc4c04",
+        "name": "Blood Orange Juice"
+      },
+      {
+        "hex": "#fca47a",
+        "name": "Apricot Wash"
+      },
+      {
+        "hex": "#fbcb04",
+        "name": "Tangerine Yellow"
+      }
+    ],
+    "industry": "Retail & E-commerce",
+    "website": "https://zalando.com",
+    "socials": {
+      "x": "https://x.com/zalando",
+      "facebook": "https://facebook.com/zalando",
+      "instagram": "https://instagram.com/zalando",
+      "linkedin": "https://linkedin.com/company/698916"
+    }
+  },
+  "kearney.com": {
+    "name": "Kearney",
+    "light": "https://media.brand.dev/8692440a-c86a-43be-b5c0-19a453a8995b.svg",
+    "dark": "https://media.brand.dev/8692440a-c86a-43be-b5c0-19a453a8995b.svg",
+    "icon": "https://media.brand.dev/d8fb37c5-3a8d-491b-b4f8-55b412462396.jpg",
+    "title": "Kearney",
+    "description": "Kearney is a global management consulting firm that delivers value, results, and impact to its clients. With a presence in over 40 countries, the company brings a strategic operations heritage and a people-centric approach to help clients achieve their goals. Kearney's teams work closely with clients to turn big ideas into working realities, driving immediate impact and long-term advantage on mission-critical issues.",
+    "slogan": "Delivering value, results, and impact together to build your future.",
+    "primaryColor": "#8c8c8c",
+    "colors": [
+      {
+        "hex": "#8c8c8c",
+        "name": "More Than A Week"
+      },
+      {
+        "hex": "#1c1c1c",
+        "name": "Eerie Black"
+      },
+      {
+        "hex": "#c9c9c9",
+        "name": "Unique Grey"
+      }
+    ],
+    "industry": "Professional Services & Agencies",
+    "website": "https://kearney.com",
+    "socials": {
+      "facebook": "https://facebook.com/atkearney",
+      "instagram": "https://instagram.com/kearneyofficial",
+      "linkedin": "https://linkedin.com/company/kearney",
+      "x": "https://x.com/atkearney",
+      "youtube": "https://youtube.com/kearneyofficial"
+    }
+  },
+  "mindsdb.com": {
+    "name": "MindsDB",
+    "light": "https://media.brand.dev/58998997-0d5b-41b7-b9af-6f91b9d0b12c.svg",
+    "dark": "https://media.brand.dev/58998997-0d5b-41b7-b9af-6f91b9d0b12c.svg",
+    "icon": "https://media.brand.dev/1eaa971e-be87-43d6-9019-77a9e8aeb233.png",
+    "title": "MindsDB",
+    "description": "MindsDB is an artificial intelligence company that connects, unifies, and responds to data from anywhere with human-level intelligence. They bring AI and data together to enable informed decision-making in real-time across enterprises. MindsDB's technology allows humans, AI agents, and applications to get highly accurate answers across disparate data sources and types.",
+    "slogan": "Connecting data and AI for real-time, human-like decision-making.",
+    "primaryColor": "#1b8494",
+    "colors": [
+      {
+        "hex": "#1b8494",
+        "name": "Pagoda Blue"
+      },
+      {
+        "hex": "#040c0c",
+        "name": "Dark Side of the Moon"
+      },
+      {
+        "hex": "#155464",
+        "name": "Baltic Trench"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://mindsdb.com",
+    "socials": {
+      "x": "https://x.com/mindsdb",
+      "facebook": "https://facebook.com/mindsdb",
+      "youtube": "https://youtube.com/@mindsdb",
+      "github": "https://github.com/mindsdb/mindsdb",
+      "linkedin": "https://linkedin.com/company/mindsdb"
+    }
+  },
+  "wayfair.com": {
+    "name": "Wayfair",
+    "light": "https://media.brand.dev/79f6b572-029a-40a0-b34f-5d1b620266b2.png",
+    "dark": "https://media.brand.dev/79f6b572-029a-40a0-b34f-5d1b620266b2.png",
+    "icon": "https://media.brand.dev/79f6b572-029a-40a0-b34f-5d1b620266b2.png",
+    "title": "Wayfair",
+    "description": "Wayfair is an e-commerce company that offers a vast selection of home products, including furniture, decor, housewares, and home improvement items, under various brands such as Wayfair, Joss & Main, and AllModern. Founded in 2002 and headquartered in Boston, Massachusetts, the company provides online shopping services with a wide range of products for every space, style, and budget, along with expert customer service and convenient shipping options.",
+    "slogan": "A Zillion Things Home",
+    "primaryColor": "#bfd23e",
+    "colors": [
+      {
+        "hex": "#bfd23e",
+        "name": "Grunervetliner"
+      },
+      {
+        "hex": "#7c2783",
+        "name": "Hello Darkness My Old Friend"
+      },
+      {
+        "hex": "#bc84bb",
+        "name": "Lavender Sweater"
+      }
+    ],
+    "industry": "Retail & E-commerce",
+    "website": "https://wayfair.com",
+    "socials": {
+      "facebook": "https://facebook.com/wayfair",
+      "x": "https://x.com/wayfair",
+      "linkedin": "https://linkedin.com/company/wayfair",
+      "crunchbase": "https://crunchbase.com/organization/wayfair"
+    }
+  },
+  "pinterest.com": {
+    "name": "Pinterest",
+    "light": "https://media.brand.dev/d858a0bc-ebdf-4648-8584-5e7b995e2ceb.png",
+    "dark": "https://media.brand.dev/d858a0bc-ebdf-4648-8584-5e7b995e2ceb.png",
+    "icon": "https://media.brand.dev/d858a0bc-ebdf-4648-8584-5e7b995e2ceb.png",
+    "title": "Pinterest",
+    "description": "Pinterest is a visual discovery platform that allows users to explore and share a vast array of ideas across various interests. Whether you're looking for cooking recipes, innovative home decor tips, fashion inspiration, or creative projects, Pinterest provides a personalized experience to help users discover and save content that resonates with them. With the tagline 'Get on board,' the platform invites users to engage with a rich tapestry of ideas and inspiration, making it easier to plan and visualize their projects and preferences. If you have any questions or need assistance, Pinterest encourages users to reach out through their support handle @AskPinterest. Join the community and unleash your creativity with Pinterest today.",
+    "slogan": "Discover recipes, home ideas, and style inspiration to try.",
+    "primaryColor": "#cb2324",
+    "colors": [
+      {
+        "hex": "#cb2324",
+        "name": "Flush Mahogany"
+      },
+      {
+        "hex": "#f08196",
+        "name": "Xoxo"
+      },
+      {
+        "hex": "#040404",
+        "name": "Armor Wash"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://pinterest.com",
+    "socials": {
+      "x": "https://x.com/pinterest"
+    }
+  },
+  "fedex.com": {
+    "name": "FedEx",
+    "light": "https://media.brand.dev/a4240221-ddb3-4d2a-8617-c75a36903569.png",
+    "dark": "https://media.brand.dev/a4240221-ddb3-4d2a-8617-c75a36903569.png",
+    "icon": "https://media.brand.dev/a4240221-ddb3-4d2a-8617-c75a36903569.png",
+    "title": "FedEx Corporation",
+    "description": "FedEx is a global leader in transportation, e-commerce, and business services, connecting people and possibilities through an extensive portfolio designed to enhance logistics. With a rich history of innovation, FedEx empowers businesses worldwide by strengthening supply chains, simplifying logistics, and improving tracking and visibility. The company leverages data from millions of shipments to continuously enhance customer experience. Committed to safety and ethical standards, FedEx prides itself on its dedicated workforce of over 575,000 team members, consistently recognized as one of the most admired and trusted employers globally. Since its inception, FedEx has transformed from 186 daily deliveries to approximately 14.5 million, epitomizing its mission of delivering more for its customers.",
+    "slogan": "Connecting people and possibilities through innovative shipping solutions.",
+    "primaryColor": "#fc6504",
+    "colors": [
+      {
+        "hex": "#fc6504",
+        "name": "Blaze Orange"
+      },
+      {
+        "hex": "#652a92",
+        "name": "Lucid Dream"
+      },
+      {
+        "hex": "#dcc2bb",
+        "name": "Thulite Rose"
+      }
+    ],
+    "industry": "Logistics & Supply Chain",
+    "website": "https://fedex.com",
+    "socials": {
+      "facebook": "https://facebook.com/fedex",
+      "x": "https://x.com/fedex",
+      "linkedin": "https://linkedin.com/company/fedex",
+      "crunchbase": "https://crunchbase.com/organization/fedex"
+    }
+  },
+  "ralphlauren.com": {
+    "name": "Polo Ralph Lauren",
+    "light": "https://media.brand.dev/094b3cbe-de17-4ebc-9b34-0625f367e4fc.png",
+    "dark": "https://media.brand.dev/094b3cbe-de17-4ebc-9b34-0625f367e4fc.png",
+    "icon": "https://media.brand.dev/2e35d12e-bbd0-49e4-8897-e4eef2be66be.png",
+    "title": "Ralph Lauren",
+    "description": "Ralph Lauren Corporation is a luxury lifestyle company that designs, markets, and distributes apparel, home furnishings, and accessories. Founded in 1967, the company is known for its timeless style and romantic elegance. Ralph Lauren offers a wide range of products, including clothing, footwear, accessories, fragrances, and home goods, under various brand names. The company sells its products through department stores, specialty stores, and directly to consumers through its retail stores and digital commerce sites, operating over 500 retail stores and 680 concession-based shop-within-shops worldwide.",
+    "slogan": "Defining timeless style since 1967",
+    "primaryColor": "#7c7c7c",
+    "colors": [
+      {
+        "hex": "#7c7c7c",
+        "name": "Namara Grey"
+      },
+      {
+        "hex": "#242424",
+        "name": "Verified Black"
+      },
+      {
+        "hex": "#eeeeee",
+        "name": "Super Silver"
+      }
+    ],
+    "industry": "Luxury & Fashion",
+    "website": "https://ralphlauren.com",
+    "socials": {
+      "x": "https://x.com/ralphlauren",
+      "instagram": "https://instagram.com/ralphlauren",
+      "facebook": "https://facebook.com/ralphlauren",
+      "linkedin": "https://linkedin.com/company/4688",
+      "crunchbase": "https://crunchbase.com/organization/ralph-lauren-inc",
+      "youtube": "https://youtube.com/user/rltvralphlauren"
+    }
+  },
+  "fidelity.com": {
+    "name": "Fidelity",
+    "light": "https://media.brand.dev/3eae43ef-efbc-4f01-ade8-03dabd819009.png",
+    "dark": "https://media.brand.dev/3eae43ef-efbc-4f01-ade8-03dabd819009.png",
+    "icon": "https://media.brand.dev/72e7d415-4f3e-4644-b78d-b37bd36bc5b8.jpg",
+    "title": "Fidelity Investments",
+    "description": "Fidelity is a privately-owned investment manager that strengthens the financial well-being of its customers by delivering tailored financial services. With $15 trillion in assets under administration, it serves a diverse range of clients, from individuals to institutions, employing over 77,000 associates across the US, Ireland, and India.",
+    "slogan": "Here to help you grow your savings and invest",
+    "primaryColor": "#040404",
+    "colors": [
+      {
+        "hex": "#040404",
+        "name": "Armor Wash"
+      },
+      {
+        "hex": "#388c47",
+        "name": "Paradise of Greenery"
+      },
+      {
+        "hex": "#93bc9c",
+        "name": "Greyed Jade"
+      }
+    ],
+    "industry": "Finance",
+    "website": "https://fidelity.com",
+    "socials": {
+      "facebook": "https://facebook.com/fidelityinvestments",
+      "x": "https://x.com/fidelity",
+      "linkedin": "https://linkedin.com/company/fidelity-investments",
+      "instagram": "https://instagram.com/fidelityinvestments",
+      "youtube": "https://youtube.com/user/fidelityinvestments"
+    }
+  },
+  "bbva.com": {
+    "name": "BBVA",
+    "light": "https://media.brand.dev/3c59252c-05ae-4e2d-9537-d54caae58c5d.png",
+    "dark": "https://media.brand.dev/133e1b67-d078-4301-81e7-855b878a8d0f.png",
+    "icon": "https://media.brand.dev/3c59252c-05ae-4e2d-9537-d54caae58c5d.png",
+    "title": "BBVA",
+    "description": "BBVA, or Banco Bilbao Vizcaya Argentaria, is a forward-thinking financial institution that pioneers digital banking solutions for its diverse customer base of 71.5 million individuals worldwide. With a rich history spanning 166 years, BBVA is driven by a commitment to innovation and inclusivity, striving to create opportunities and a greener future for all. Employing over 121,000 dedicated professionals, the company fosters a collaborative environment that encourages growth and excellence among its team members. Through continuous digital transformation, BBVA redefines banking by providing cutting-edge services and leveraging disruptive innovations. The company questions conventional practices, seeking to explore new avenues and evolve in an ever-changing financial landscape. BBVA's mission is to lead the global banking transformation, ensuring that everyone has access to the tools and resources necessary for financial success in the 21st century.",
+    "slogan": "Leading the transformation of banking for a greener, inclusive future.",
+    "primaryColor": "#30cfd1",
+    "colors": [
+      {
+        "hex": "#30cfd1",
+        "name": "Turquoise Panic"
+      },
+      {
+        "hex": "#225380",
+        "name": "Blueberry Twist"
+      },
+      {
+        "hex": "#63adbd",
+        "name": "Ocean Trip"
+      }
+    ],
+    "industry": "Finance",
+    "website": "https://bbva.com",
+    "socials": {
+      "x": "https://x.com/bbva",
+      "instagram": "https://instagram.com/bbva",
+      "facebook": "https://facebook.com/pg/bbva.argentina",
+      "linkedin": "https://linkedin.com/company/bbva-argentina",
+      "crunchbase": "https://crunchbase.com/organization/bbva-c51c",
+      "youtube": "https://youtube.com/user/bbva"
+    }
+  },
+  "walmart.com": {
+    "name": "Walmart",
+    "light": "https://media.brand.dev/ea1d1c38-badc-4104-bd85-66083f798494.svg",
+    "dark": "https://media.brand.dev/913d59f3-a532-41a0-bcba-a823a89022e3.png",
+    "icon": "https://media.brand.dev/b4917970-c7b5-4d7b-8ee4-76033e996462.jpg",
+    "title": "Walmart",
+    "description": "Walmart is a global retail corporation operating discount department and warehouse stores. Founded by Sam Walton 60 years ago, the company is committed to helping customers save money and live better. With a diverse family of brands, Walmart is reinventing the shopping experience with a focus on innovation and customer satisfaction, while providing a workplace where associates can build a career they're proud of.",
+    "slogan": "Save Money. Live Better.",
+    "primaryColor": "#fbc424",
+    "colors": [
+      {
+        "hex": "#fbc424",
+        "name": "Ripe Mango"
+      },
+      {
+        "hex": "#f8d975",
+        "name": "Solar Energy"
+      },
+      {
+        "hex": "#0554e2",
+        "name": "Frosted Blueberries"
+      }
+    ],
+    "industry": "Retail & E-commerce",
+    "website": "https://walmart.com",
+    "socials": {
+      "facebook": "https://facebook.com/walmart",
+      "x": "https://x.com/walmart",
+      "linkedin": "https://linkedin.com/company/walmart",
+      "instagram": "https://instagram.com/walmart",
+      "youtube": "https://youtube.com/user/walmart"
+    }
+  },
+  "databricks.com": {
+    "name": "Databricks",
+    "light": "https://media.brand.dev/5afc5d5d-ce22-428a-812f-4683aca4598a.jpg",
+    "dark": "https://media.brand.dev/5c6e27c0-64fe-4e45-91ea-ac3f2a896f93.png",
+    "icon": "https://media.brand.dev/5afc5d5d-ce22-428a-812f-4683aca4598a.jpg",
+    "title": "Databricks",
+    "description": "Databricks is a data and AI company that provides a unified platform for organizations to manage and utilize their data, leveraging technologies such as Lakehouse, Apache Spark, and MLflow to drive data-driven decision making and innovation.",
+    "slogan": "Accelerating innovation through unified data, AI, and analytics for all.",
+    "primaryColor": "#f4f4f4",
+    "colors": [
+      {
+        "hex": "#f4f4f4",
+        "name": "Lighthouse"
+      },
+      {
+        "hex": "#fb3525",
+        "name": "Red Card"
+      },
+      {
+        "hex": "#f49c8c",
+        "name": "Fruit Shake"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://databricks.com",
+    "socials": {
+      "x": "https://x.com/databricks",
+      "youtube": "https://youtube.com/@databricks",
+      "facebook": "https://facebook.com/pages/databricks/560203607379694",
+      "instagram": "https://instagram.com/databricksinc",
+      "linkedin": "https://linkedin.com/company/databricks"
+    }
+  },
+  "anyscale.com": {
+    "name": "AnyScale",
+    "light": "https://media.brand.dev/5f60b625-cf0c-4bba-8b31-91c29189949f.svg",
+    "dark": "https://media.brand.dev/5f60b625-cf0c-4bba-8b31-91c29189949f.svg",
+    "icon": "https://media.brand.dev/e3b37c21-94b7-4f27-a019-caeeaa010e8d.jpg",
+    "title": "Anyscale",
+    "description": "Anyscale is a company that helps developers build and scale AI applications using the Ray framework. They provide a platform that enables users to run AI workloads on any cloud or on-premises, making it easy to modernize AI capabilities. Trusted by top tech companies like OpenAI, Uber, and Airbnb, Anyscale's technology is designed to be scalable and accessible to developers of all skill levels.",
+    "slogan": "Scale AI. Anywhere.",
+    "primaryColor": "#0564fb",
+    "colors": [
+      {
+        "hex": "#0564fb",
+        "name": "Bright Blue"
+      },
+      {
+        "hex": "#7cb4f4",
+        "name": "Fly Away"
+      },
+      {
+        "hex": "#040404",
+        "name": "Armor Wash"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://anyscale.com",
+    "socials": {
+      "github": "https://github.com/anyscale",
+      "facebook": "https://facebook.com/anyscalecompute",
+      "linkedin": "https://linkedin.com/company/joinanyscale",
+      "x": "https://x.com/anyscalecompute"
+    }
+  },
+  "nestle.com": {
+    "name": "Nestlé",
+    "light": "https://media.brand.dev/4e8e52c3-6625-496d-82ab-a92cfa195047.png",
+    "dark": "https://media.brand.dev/4e8e52c3-6625-496d-82ab-a92cfa195047.png",
+    "icon": "https://media.brand.dev/4e8e52c3-6625-496d-82ab-a92cfa195047.png",
+    "title": "Nestlé",
+    "description": "Nestlé is the world's largest food and beverage company, driven by a mission to unlock the power of food to enhance quality of life for everyone. With a rich history dating back to 1866, the company has grown to employ around 273,000 people across almost every country, offering a diverse portfolio of products and services across various food and beverage categories. Guided by its values rooted in respect, Nestlé is committed to helping people care for themselves and their families, while striving for excellence in everything they do.",
+    "slogan": "Good food, Good life",
+    "primaryColor": "#786858",
+    "colors": [
+      {
+        "hex": "#786858",
+        "name": "Superior Bronze"
+      },
+      {
+        "hex": "#5e4b37",
+        "name": "Beauty Spot"
+      },
+      {
+        "hex": "#c6c0b9",
+        "name": "Gettysburg Grey"
+      }
+    ],
+    "industry": "Consumer Packaged Goods (CPG)",
+    "website": "https://nestle.com",
+    "socials": {
+      "facebook": "https://facebook.com/nestle",
+      "instagram": "https://instagram.com/nestle",
+      "linkedin": "https://linkedin.com/company/1393",
+      "x": "https://x.com/nestle",
+      "youtube": "https://youtube.com/user/nestlecorporate"
+    }
+  },
+  "thrasio.com": {
+    "name": "Thrasio",
+    "light": "https://media.brand.dev/6730ba2a-c122-4fbc-86f4-93067a0c30d5.jpg",
+    "dark": "https://media.brand.dev/06b58492-bc90-487d-8809-4fa5b5e7ac49.svg",
+    "icon": "https://media.brand.dev/6730ba2a-c122-4fbc-86f4-93067a0c30d5.jpg",
+    "title": "Thrasio",
+    "description": "Thrasio is a leading consumer goods company dedicated to transforming beloved products into accessible essentials for everyone. With a mission encapsulated in their motto 'How Goods Become Great™', Thrasio leverages data science and industry expertise to analyze popular products and enhance their quality or develop innovative alternatives that meet evolving consumer demands. The company collaborates with entrepreneurs who share their vision, promoting diversity, sustainability, and equity in their operations. By streamlining the process of selling e-commerce and Amazon FBA businesses, Thrasio ensures sellers can transition smoothly towards rewarding payouts while continuing to grow their brands. Their commitment to continuous improvement positions them at the forefront of the next-generation consumer goods industry.",
+    "slogan": "Reimagining how the world’s most loved products become accessible to everyone.",
+    "primaryColor": "#051544",
+    "colors": [
+      {
+        "hex": "#051544",
+        "name": "Deep Cove"
+      },
+      {
+        "hex": "#848ca4",
+        "name": "Violet Aura"
+      },
+      {
+        "hex": "#cdcfda",
+        "name": "Floral Note"
+      }
+    ],
+    "industry": "Retail & E-commerce",
+    "website": "https://thrasio.com",
+    "socials": {
+      "youtube": "https://youtube.com/c/thrasio",
+      "instagram": "https://instagram.com/thras.io",
+      "facebook": "https://facebook.com/thrasio",
+      "x": "https://x.com/thrasio",
+      "linkedin": "https://linkedin.com/company/thrasio",
+      "crunchbase": "https://crunchbase.com/organization/thrasio"
+    }
+  },
+  "mckinsey.com": {
+    "name": "McKinsey",
+    "light": "https://media.brand.dev/99bf9b82-48a2-438b-be48-a3a45c7c1ca6.jpg",
+    "dark": "https://media.brand.dev/99bf9b82-48a2-438b-be48-a3a45c7c1ca6.jpg",
+    "icon": "https://media.brand.dev/99bf9b82-48a2-438b-be48-a3a45c7c1ca6.jpg",
+    "title": "McKinsey & Company",
+    "description": "McKinsey & Company is a global management consulting firm that works with leading organizations across various sectors. They provide expertise to businesses, governments, and institutions, helping them address complex challenges and achieve their goals. With a global presence and deep industry knowledge, McKinsey partners with clients to build capabilities, drive innovation, and achieve sustainable growth.",
+    "slogan": "Trusted global advisor solving immense challenges for a sustainable future",
+    "primaryColor": "#1659bf",
+    "colors": [
+      {
+        "hex": "#1659bf",
+        "name": "Amnesia Blue"
+      },
+      {
+        "hex": "#0b2753",
+        "name": "Dark Tyrian Blue"
+      }
+    ],
+    "industry": "Professional Services & Agencies",
+    "website": "https://mckinsey.com",
+    "socials": {
+      "x": "https://x.com/mckinsey",
+      "youtube": "https://youtube.com/@mckinsey/podcasts",
+      "facebook": "https://facebook.com/mckinsey",
+      "linkedin": "https://linkedin.com/company/1371"
+    }
+  },
+  "grafana.com": {
+    "name": "Grafana",
+    "light": "https://media.brand.dev/f7c97fd7-1a85-4ded-9967-f33485f46464.png",
+    "dark": "https://media.brand.dev/3b049957-b6aa-4fd0-8479-093017d57eed.svg",
+    "icon": "https://media.brand.dev/f7c97fd7-1a85-4ded-9967-f33485f46464.png",
+    "title": "Grafana Labs",
+    "description": "Grafana Labs is a company dedicated to providing open source software solutions for monitoring, visualization, and metric analytics. As the creators of Grafana, Loki, Mimir, and Tempo, they offer leading software for visualizing operational data. Grafana Labs empowers users to optimize their monitoring with Grafana, enabling unified monitoring and escaping vendor lock-in and costly closed solutions. Grafana, their flagship product, is the go-to choice for analytics and monitoring across all databases.",
+    "slogan": "Visualize, monitor, control - Grafana, the open source database solution.",
+    "primaryColor": "#f58222",
+    "colors": [
+      {
+        "hex": "#f58222",
+        "name": "Ornery Tangerine"
+      },
+      {
+        "hex": "#f9c937",
+        "name": "Banana Boat"
+      },
+      {
+        "hex": "#f4f4f4",
+        "name": "Lighthouse"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://grafana.com",
+    "socials": {
+      "facebook": "https://facebook.com/grafana",
+      "x": "https://x.com/grafana",
+      "linkedin": "https://linkedin.com/company/grafana-labs"
+    }
+  },
+  "uipath.com": {
+    "name": "UiPath",
+    "light": "https://media.brand.dev/704eafb8-7edc-42de-9f23-4c50295fb086.png",
+    "dark": "https://media.brand.dev/c0483a54-bd77-440e-a9de-a9ff488012c6.svg",
+    "icon": "https://media.brand.dev/704eafb8-7edc-42de-9f23-4c50295fb086.png",
+    "title": "UiPath",
+    "description": "UiPath is a leading software company specializing in robotic process automation (RPA) and artificial intelligence (AI) applications. With a visionary approach to enhancing human potential, UiPath aims to transform business operations through innovative automation solutions. The UiPath Platform™ facilitates a new era of 'agentic automation', where robots, AI models, and human input work together seamlessly to enhance decision-making and operational efficiency. Focused on security, accuracy, and resilience, UiPath empowers businesses to streamline workflows and increase productivity by leveraging state-of-the-art AI technologies that mimic human intelligence. Through their advanced automation capabilities, UiPath is dedicated to revolutionizing various industries and driving AI transformation at all organizational levels.",
+    "slogan": "Empower your business with AI-driven agentic automation and innovation.",
+    "primaryColor": "#fc4414",
+    "colors": [
+      {
+        "hex": "#fc4414",
+        "name": "Coin Slot"
+      },
+      {
+        "hex": "#eea484",
+        "name": "Mamey"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://uipath.com",
+    "socials": {
+      "facebook": "https://facebook.com/uipath",
+      "x": "https://x.com/uipath",
+      "youtube": "https://youtube.com/uipath",
+      "linkedin": "https://linkedin.com/company/uipath",
+      "crunchbase": "https://crunchbase.com/organization/uipath",
+      "instagram": "https://instagram.com/uipathglobal"
+    }
+  },
+  "fiddlehead.io": {
+    "name": "Fiddlehead Technology",
+    "light": "https://media.brand.dev/9f1d6ed4-3683-4cf7-bae3-74aa596290cf.png",
+    "dark": "https://media.brand.dev/9f1d6ed4-3683-4cf7-bae3-74aa596290cf.png",
+    "icon": "https://media.brand.dev/9f1d6ed4-3683-4cf7-bae3-74aa596290cf.png",
+    "title": "Fiddlehead",
+    "description": "Fiddlehead is a data science and advanced analytics consultant that helps food and beverage companies make data-driven decisions. They utilize machine learning to provide elegant solutions to complex problems in the fast-moving consumer goods industry, resulting in more accurate demand forecasts and competitor insights. Fiddlehead's advanced AI solutions enable companies to innovate, optimize operations, reduce costs, increase revenue, and enhance security.",
+    "slogan": "Empowering Food & Beverage through Data-Driven Insights and Advanced Analytics",
+    "primaryColor": "#0ca4b3",
+    "colors": [
+      {
+        "hex": "#0ca4b3",
+        "name": "Aare River Brienz"
+      },
+      {
+        "hex": "#65c2ce",
+        "name": "Arctic Ocean"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://fiddlehead.io",
+    "socials": {
+      "linkedin": "https://linkedin.com/company/fiddlehead-technology-inc-",
+      "x": "https://x.com/fiddleheadtech"
+    }
+  },
+  "mercadolibre.com": {
+    "name": "Mercado Libre",
+    "light": "https://media.brand.dev/c0989c4d-085b-414f-96bf-7f40a2fcb6af.png",
+    "dark": "https://media.brand.dev/c0989c4d-085b-414f-96bf-7f40a2fcb6af.png",
+    "icon": "https://media.brand.dev/c0989c4d-085b-414f-96bf-7f40a2fcb6af.png",
+    "title": "Mercado Libre",
+    "description": "MercadoLibre is Latin America's leading e-commerce technology company, operating online commerce platforms across 18 countries. Founded in 1999, it provides a range of services including online marketplaces, payment solutions, logistics, advertising, and classified listings, facilitating e-transactions for individuals and companies.",
+    "slogan": "Compre productos con Envío Gratis en el día",
+    "primaryColor": "#f4df08",
+    "colors": [
+      {
+        "hex": "#f4df08",
+        "name": "Eternal Summer"
+      },
+      {
+        "hex": "#313475",
+        "name": "Good Karma"
+      },
+      {
+        "hex": "#bbbcd0",
+        "name": "Blue Haze"
+      }
+    ],
+    "industry": "Retail & E-commerce",
+    "website": "https://mercadolibre.com",
+    "socials": {
+      "facebook": "https://facebook.com/mercadolibre",
+      "x": "https://x.com/mercadolibre",
+      "linkedin": "https://linkedin.com/company/mercadolibre",
+      "crunchbase": "https://crunchbase.com/organization/mercadolibre"
+    }
+  },
+  "ipce.ru": {
+    "name": "IPCE-RAS",
+    "light": "https://media.brand.dev/9cda20b1-c555-44be-8565-1b6b11d609b6.svg",
+    "dark": "https://media.brand.dev/9cda20b1-c555-44be-8565-1b6b11d609b6.svg",
+    "icon": "https://media.brand.dev/9cda20b1-c555-44be-8565-1b6b11d609b6.svg",
+    "title": "Энергия",
+    "description": "Энергия - a manufacturing company that designs, assembles, and delivers reliable and modern electrical equipment across Russia and the CIS. With over 15 years of experience, they provide high-quality electro-technical solutions.",
+    "slogan": "Надежное электротехническое оборудование — энергия для вашего успеха.",
+    "primaryColor": "#fc8b1e",
+    "colors": [
+      {
+        "hex": "#fc8b1e",
+        "name": "Flame Orange"
+      },
+      {
+        "hex": "#075f9a",
+        "name": "Hyper Blue"
+      },
+      {
+        "hex": "#fcb234",
+        "name": "Corona"
+      }
+    ],
+    "industry": "Industrial & Energy",
+    "website": "https://ipce.ru",
+    "socials": {}
+  },
+  "montecarlodata.com": {
+    "name": "Monte Carlo Data",
+    "light": "https://media.brand.dev/e441d24e-1616-449a-8430-7b838f2123a6.png",
+    "dark": "https://media.brand.dev/e441d24e-1616-449a-8430-7b838f2123a6.png",
+    "icon": "https://media.brand.dev/377d95c8-d168-4b23-b6f7-23c64022d0e0.jpg",
+    "title": "Monte Carlo",
+    "description": "Monte Carlo is a digital data reliability platform that helps enterprise organizations monitor, detect, and resolve issues with their data and AI systems. It provides end-to-end data and AI observability, allowing teams to quickly identify and fix problems, reducing data downtime and accelerating data adoption.",
+    "slogan": "Data reliability delivered.",
+    "primaryColor": "#248cf3",
+    "colors": [
+      {
+        "hex": "#248cf3",
+        "name": "Karimun Blue"
+      },
+      {
+        "hex": "#74b4f4",
+        "name": "Broken Blue"
+      },
+      {
+        "hex": "#042434",
+        "name": "Midnight Dreams"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://montecarlodata.com",
+    "socials": {
+      "x": "https://x.com/montecarlodata",
+      "facebook": "https://facebook.com/montecarlodata",
+      "instagram": "https://instagram.com/montecarlodata",
+      "linkedin": "https://linkedin.com/company/monte-carlo-data"
+    }
+  },
+  "sdg.group": {
+    "name": "SDG Group",
+    "light": null,
+    "dark": null
+  },
+  "dillards.com": {
+    "name": "Dillard’s",
+    "light": "https://media.brand.dev/00b9735b-ff51-41bb-b2dc-0c0d04a12299.png",
+    "dark": "https://media.brand.dev/51fb3340-b808-40f9-ad2c-d2bf29eafc3e.png",
+    "icon": "https://media.brand.dev/00b9735b-ff51-41bb-b2dc-0c0d04a12299.png",
+    "title": "Dillard's",
+    "description": "Dillard's Inc. is a prominent luxury department store chain in the United States, recognized as one of the largest retailers of fashion apparel and home furnishings, with annual revenues surpassing $6.1 billion. The company prides itself on providing customers with top-notch fashion and value, featuring a diverse assortment of apparel and home goods, along with outstanding customer service. Dillard's offers a wide range of products, showcasing both national and exclusive brand selections. With nearly 300 Dillard's locations across 29 states, the company maintains a strong presence in the retail market, all unified under the Dillard's nameplate.",
+    "slogan": "Maximizing fashion and value for exceptional shopping experiences.",
+    "primaryColor": "#7c7c7c",
+    "colors": [
+      {
+        "hex": "#7c7c7c",
+        "name": "Namara Grey"
+      },
+      {
+        "hex": "#080808",
+        "name": "Reversed Grey"
+      },
+      {
+        "hex": "#bababa",
+        "name": "Baby Talk Grey"
+      }
+    ],
+    "industry": "Retail & E-commerce",
+    "website": "https://dillards.com",
+    "socials": {
+      "linkedin": "https://linkedin.com/company/dillards",
+      "crunchbase": "https://crunchbase.com/organization/dillards"
+    }
+  },
+  "ako.ai": {
+    "name": "Ako-ai",
+    "light": null,
+    "dark": null,
+    "icon": null,
+    "title": "Ako",
+    "description": "Ako.ai is a technology company that appears to be utilizing the nginx web server. The nginx web server is a popular open-source solution for serving web content. Although the default nginx page is currently displayed, the company is likely to be using this as a foundation for their online presence, with further configuration and customization required to tailor the server to their specific needs.",
+    "slogan": "Empowering Your Web Presence with Nginx’s Reliable, Fast, and Secure Server",
+    "primaryColor": null,
+    "colors": [],
+    "industry": "Technology",
+    "website": "https://ako.ai",
+    "socials": {
+      "linkedin": "https://linkedin.com/company/akoai",
+      "x": "https://x.com/doctor_harves"
+    }
+  },
+  "scopexits.com": {
+    "name": "Scopex ITS",
+    "light": null,
+    "dark": null
+  },
+  "mondelezinternational.com": {
+    "name": "Mondelez International",
+    "light": "https://media.brand.dev/719b71ea-ed6d-481e-ab6c-bed4a82e80fc.jpg",
+    "dark": "https://media.brand.dev/719b71ea-ed6d-481e-ab6c-bed4a82e80fc.jpg",
+    "icon": "https://media.brand.dev/451b781f-6716-4c40-a095-ab2fa1acb824.png",
+    "title": "Mondelez International",
+    "description": "Mondelez International is a global food and beverage company that manufactures and sells snack products, including biscuits, chocolates, and gums, in over 150 countries. With iconic brands like Oreo, Cadbury, and Milka, the company aims to empower people to snack right by offering the right snack for the right moment, made the right way. Headquartered in Chicago, Illinois, Mondelez International employs approximately 80,000 people worldwide.",
+    "slogan": "Empowering People to Snack Right",
+    "primaryColor": "#e90c34",
+    "colors": [
+      {
+        "hex": "#e90c34",
+        "name": "Barberry"
+      },
+      {
+        "hex": "#431c83",
+        "name": "Galactic Civilization"
+      },
+      {
+        "hex": "#6e5385",
+        "name": "Gutsy Grape"
+      }
+    ],
+    "industry": "Consumer Packaged Goods (CPG)",
+    "website": "https://mondelezinternational.com",
+    "socials": {
+      "facebook": "https://facebook.com/mondelezinternational",
+      "instagram": "https://instagram.com/mondelez_international",
+      "x": "https://x.com/mdlz",
+      "linkedin": "https://linkedin.com/company/mondelezinternational",
+      "crunchbase": "https://crunchbase.com/organization/mondelez-international",
+      "youtube": "https://youtube.com/@mdlz"
+    }
+  },
+  "harmony.ai": {
+    "name": "HarmonyAI",
+    "light": null,
+    "dark": null
+  },
+  "ey.com": {
+    "name": "EY",
+    "light": "https://media.brand.dev/18cd9f25-6a08-48fb-8528-c3f85e62469d.svg",
+    "dark": "https://media.brand.dev/18cd9f25-6a08-48fb-8528-c3f85e62469d.svg",
+    "icon": "https://media.brand.dev/7ef9e571-95f2-4fc1-9b33-04d5a4b19b90.png",
+    "title": "EY",
+    "description": "EY is a global professional services firm that provides assurance, consulting, tax, and transaction services to help clients grow, transform, and build a better working world. With a commitment to building trust and confidence, EY solves complex business challenges and shapes the future for its clients and the broader community.",
+    "slogan": "Building a better working world",
+    "primaryColor": "#f0dd0b",
+    "colors": [
+      {
+        "hex": "#f0dd0b",
+        "name": "Yellow Buzzing"
+      },
+      {
+        "hex": "#2d2d3c",
+        "name": "Black Rock"
+      },
+      {
+        "hex": "#cacacf",
+        "name": "Sharp Grey"
+      }
+    ],
+    "industry": "Professional Services & Agencies",
+    "website": "https://ey.com",
+    "socials": {
+      "facebook": "https://facebook.com/pages/ernst-young/195665063800329",
+      "linkedin": "https://linkedin.com/company/1073",
+      "x": "https://x.com/eynews",
+      "youtube": "https://youtube.com/ernstandyoungglobal"
+    }
+  },
+  "doordash.com": {
+    "name": "DoorDash",
+    "light": "https://media.brand.dev/e42a699a-bc85-4427-ac10-77e6d9dc0bf0.jpg",
+    "dark": "https://media.brand.dev/e42a699a-bc85-4427-ac10-77e6d9dc0bf0.jpg",
+    "icon": "https://media.brand.dev/e42a699a-bc85-4427-ac10-77e6d9dc0bf0.jpg",
+    "title": "DoorDash",
+    "description": "DoorDash is a technology company that connects customers with their favorite local and national businesses through its online and mobile platforms. DoorDash operates a logistics network that enables merchants to deliver food and other goods to customers, providing a convenient and seamless experience. The company partners with a wide range of businesses, from small, independent restaurants to large chains, to offer a diverse selection of cuisine and products.",
+    "slogan": "The Shortest Distance Between You and Your Favorite Local Stores",
+    "primaryColor": "#fc340c",
+    "colors": [
+      {
+        "hex": "#fc340c",
+        "name": "Rocket Science"
+      },
+      {
+        "hex": "#f49c84",
+        "name": "Rose Essence"
+      }
+    ],
+    "industry": "Retail & E-commerce",
+    "website": "https://doordash.com",
+    "socials": {
+      "facebook": "https://facebook.com/doordash",
+      "instagram": "https://instagram.com/caviar",
+      "linkedin": "https://linkedin.com/company/3205573",
+      "x": "https://x.com/doordash"
+    }
+  },
+  "tesla.com": {
+    "name": "Tesla",
+    "light": "https://media.brand.dev/21d30021-7040-4b86-b98f-a172d8931bfd.svg",
+    "dark": "https://media.brand.dev/21d30021-7040-4b86-b98f-a172d8931bfd.svg",
+    "icon": "https://media.brand.dev/0defd062-3b5f-4268-a16b-4fdeca6d64f6.png",
+    "title": "Tesla",
+    "description": "Tesla, Inc. is a leading sustainable energy company that designs, manufactures, and sells electric vehicles, solar energy generation, and energy storage products. Headquartered in Austin, Texas, Tesla operates globally with a mission to accelerate the world's transition to sustainable abundance. With a team of over 100,000 employees across six vertically integrated factories, Tesla is committed to innovating and challenging conventional approaches to create a better world.",
+    "slogan": "Accelerating the world's transition to sustainable energy",
+    "primaryColor": "#040404",
+    "colors": [
+      {
+        "hex": "#040404",
+        "name": "Armor Wash"
+      },
+      {
+        "hex": "#e31c35",
+        "name": "Transfusion"
+      },
+      {
+        "hex": "#df889c",
+        "name": "Melancholy"
+      }
+    ],
+    "industry": "Automotive & Transportation",
+    "website": "https://tesla.com",
+    "socials": {
+      "x": "https://x.com/tesla",
+      "facebook": "https://facebook.com/tesla",
+      "linkedin": "https://linkedin.com/company/15564"
+    }
+  },
+  "chevron.com": {
+    "name": "Chevron",
+    "light": "https://media.brand.dev/1fb31a04-5f24-4fa3-bf2f-0f6bd34e1eec.png",
+    "dark": "https://media.brand.dev/1fb31a04-5f24-4fa3-bf2f-0f6bd34e1eec.png",
+    "icon": "https://media.brand.dev/1fb31a04-5f24-4fa3-bf2f-0f6bd34e1eec.png",
+    "title": "Chevron Corporation",
+    "description": "Chevron Corporation is a leading integrated energy and technology company dedicated to providing affordable, reliable, and cleaner energy solutions to meet the world's growing energy demands. With a strong emphasis on innovation and collaboration, Chevron's skilled workforce tackles the complex challenges of the energy sector, both in the present and for the future. The company engages in various aspects of the energy landscape, including oil and natural gas exploration, refining and marketing gasoline, as well as producing chemicals. Through their commitment to sustainability and technological advancement, Chevron aims to shape a better energy future while ensuring responsible practices across their operations.",
+    "slogan": "Together, we’ll take on the future with ingenuity and creativity.",
+    "primaryColor": "#d0132e",
+    "colors": [
+      {
+        "hex": "#d0132e",
+        "name": "Goji Berry"
+      },
+      {
+        "hex": "#04559c",
+        "name": "Standing Waters"
+      },
+      {
+        "hex": "#1d82be",
+        "name": "Skylla"
+      }
+    ],
+    "industry": "Industrial & Energy",
+    "website": "https://chevron.com",
+    "socials": {
+      "facebook": "https://facebook.com/chevron",
+      "x": "https://x.com/chevron",
+      "instagram": "https://instagram.com/chevron",
+      "tiktok": "https://tiktok.com/@chevron",
+      "linkedin": "https://linkedin.com/company/chevron",
+      "crunchbase": "https://crunchbase.com/organization/chevron",
+      "youtube": "https://youtube.com/user/chevron"
+    }
+  },
+  "vans.com": {
+    "name": "Vans",
+    "light": "https://media.brand.dev/a91f3ae9-b8d0-463e-824c-725f9ab9043e.png",
+    "dark": "https://media.brand.dev/a91f3ae9-b8d0-463e-824c-725f9ab9043e.png",
+    "icon": "https://media.brand.dev/a91f3ae9-b8d0-463e-824c-725f9ab9043e.png",
+    "title": "Vans",
+    "description": "Vans is a lifestyle brand that embodies the spirit of youthful nonconformity and creativity, inspiring individuals to push beyond the boundaries of what is possible. With a rich history rooted in skate culture, Vans has become a global icon, driving movements and fostering a community that values self-expression and individuality.",
+    "slogan": "Express Yourself with Vans: The Original Off The Wall Skate Fashion Icon",
+    "primaryColor": "#b53c45",
+    "colors": [
+      {
+        "hex": "#b53c45",
+        "name": "Pomegranate Red"
+      },
+      {
+        "hex": "#4f5050",
+        "name": "Fiftieth Shade of Grey"
+      },
+      {
+        "hex": "#eee0e1",
+        "name": "Barely Rose"
+      }
+    ],
+    "industry": "Luxury & Fashion",
+    "website": "https://vans.com",
+    "socials": {
+      "x": "https://x.com/vans",
+      "facebook": "https://facebook.com/vans",
+      "instagram": "https://instagram.com/vans",
+      "tiktok": "https://tiktok.com/@vans",
+      "linkedin": "https://linkedin.com/company/166767",
+      "youtube": "https://youtube.com/user/vansshoes66"
+    }
+  },
+  "linkedin.com": {
+    "name": "LinkedIn",
+    "light": "https://media.brand.dev/d9eec136-1b58-4560-8c2a-e122eba9a857.jpg",
+    "dark": "https://media.brand.dev/d9eec136-1b58-4560-8c2a-e122eba9a857.jpg",
+    "icon": "https://media.brand.dev/d9eec136-1b58-4560-8c2a-e122eba9a857.jpg",
+    "title": "LinkedIn",
+    "description": "LinkedIn is the world's largest professional networking site, founded in 2003. It enables members to create business connections, search for jobs, and find potential clients, fostering a community of career opportunities, advice, and inspiration. With over 1 billion members globally, including executives from every Fortune 500 company, LinkedIn aims to make professionals more productive and successful. The company generates revenue through its Talent Solutions, Marketing Solutions, Sales Solutions, and Premium Subscriptions offerings. Headquartered in Silicon Valley with offices worldwide, LinkedIn is a premier platform for managing professional identity, building and engaging with professional networks, and accessing valuable knowledge, insights, and opportunities.",
+    "slogan": "Connect to opportunity and achieve your career goals.",
+    "primaryColor": "#0c64c4",
+    "colors": [
+      {
+        "hex": "#0c64c4",
+        "name": "Blue Diamond"
+      },
+      {
+        "hex": "#84b4dc",
+        "name": "Dun Morogh Blue"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://linkedin.com",
+    "socials": {
+      "x": "https://x.com/linkedin",
+      "facebook": "https://facebook.com/linkedin",
+      "linkedin": "https://linkedin.com/company/linkedin",
+      "crunchbase": "https://crunchbase.com/organization/linkedin"
+    }
+  },
+  "stihl.com": {
+    "name": "Stihl",
+    "light": "https://media.brand.dev/23468e56-16a5-4af9-86bb-85344a5ba23c.jpg",
+    "dark": "https://media.brand.dev/5baa25f9-731b-47ef-b8f8-d9c1d69dd0a5.png",
+    "icon": "https://media.brand.dev/23468e56-16a5-4af9-86bb-85344a5ba23c.jpg",
+    "title": "STIHL",
+    "description": "STIHL, founded in 1926 by Andreas Stihl, is a globally recognized manufacturer of handheld outdoor power equipment, notably known for being the top-selling brand of chain saws worldwide. As a family-owned business deeply rooted in tradition, STIHL combines innovation with sustainability to provide customers with high-quality, reliable products that cater to professionals and hobbyists alike. Their range of sophisticated technology meets the needs of users seeking effective, long-lasting tools for various outdoor tasks. With a commitment to fostering personal and professional growth, STIHL encourages a culture of innovation and excellence among its global workforce. By offering challenging opportunities and valuing individual contributions, STIHL continues to uphold its legacy of nearly a century while looking towards the future with a focus on quality and customer satisfaction.",
+    "slogan": "Building on experience, getting things done, helping people grow.",
+    "primaryColor": "#f37c1d",
+    "colors": [
+      {
+        "hex": "#f37c1d",
+        "name": "Consumed by Fire"
+      },
+      {
+        "hex": "#e2bc8c",
+        "name": "Desert Dust"
+      }
+    ],
+    "industry": "Industrial & Energy",
+    "website": "https://stihl.com",
+    "socials": {
+      "youtube": "https://youtube.com/@stihl/videos",
+      "instagram": "https://instagram.com/stihl",
+      "facebook": "https://facebook.com/stihl",
+      "x": "https://x.com/stihl",
+      "linkedin": "https://linkedin.com/company/stihl"
+    }
+  },
+  "cvs.com": {
+    "name": "CVS",
+    "light": "https://media.brand.dev/e1fb23e0-df9e-4891-9c1a-fb4998bf4a86.png",
+    "dark": "https://media.brand.dev/e1fb23e0-df9e-4891-9c1a-fb4998bf4a86.png",
+    "icon": "https://media.brand.dev/e1fb23e0-df9e-4891-9c1a-fb4998bf4a86.png",
+    "title": "CVS",
+    "description": "CVS Health is a leading healthcare company that brings people, products, and services together to help individuals achieve better health outcomes. With a focus on providing accessible and affordable healthcare solutions, CVS Health is committed to making a positive impact on the lives of its customers.",
+    "slogan": "Bringing heart. Prioritizing health. Getting there together.",
+    "primaryColor": "#cc0707",
+    "colors": [
+      {
+        "hex": "#cc0707",
+        "name": "Rebellion Red"
+      },
+      {
+        "hex": "#e47c7c",
+        "name": "Lively Coral"
+      }
+    ],
+    "industry": "Retail & E-commerce",
+    "website": "https://cvs.com",
+    "socials": {
+      "facebook": "https://facebook.com/cvs",
+      "instagram": "https://instagram.com/cvspharmacy",
+      "linkedin": "https://linkedin.com/company/cvs-health",
+      "x": "https://x.com/cvspharmacy",
+      "youtube": "https://youtube.com/cvspharmacyvideos"
+    }
+  },
+  "caterpillar.com": {
+    "name": "Caterpillar",
+    "light": "https://media.brand.dev/ce02b467-738c-4148-9c33-fbab6258b8a6.png",
+    "dark": "https://media.brand.dev/ce02b467-738c-4148-9c33-fbab6258b8a6.png",
+    "icon": "https://media.brand.dev/8c5ff194-00b0-4790-9c6a-89f9e2bd4cdb.png",
+    "title": "Caterpillar",
+    "description": "Caterpillar Inc. is a global leader in manufacturing construction and mining equipment, diesel and natural gas engines, and industrial gas turbines. Operating through three primary segments - Construction Industries, Resource Industries, and Energy & Transportation - the company provides innovative products and services to customers worldwide, backed by a global dealer network. With a financial services arm, Financial Products, Caterpillar also offers financing and related services. Founded in 1925, the company is headquartered in Deerfield, Illinois, and has achieved $64.8 billion in sales and revenues as of 2024.",
+    "slogan": "Let's Do The Work",
+    "primaryColor": "#848484",
+    "colors": [
+      {
+        "hex": "#848484",
+        "name": "Dover Grey"
+      },
+      {
+        "hex": "#151515",
+        "name": "Matt Black"
+      },
+      {
+        "hex": "#d1d1d1",
+        "name": "Clouded Vision"
+      }
+    ],
+    "industry": "Industrial & Energy",
+    "website": "https://caterpillar.com",
+    "socials": {
+      "facebook": "https://facebook.com/caterpillar",
+      "x": "https://x.com/caterpillarinc",
+      "linkedin": "https://linkedin.com/company/caterpillar-inc",
+      "crunchbase": "https://crunchbase.com/organization/caterpillar-inc",
+      "instagram": "https://instagram.com/caterpillarinc",
+      "youtube": "https://youtube.com/caterpillarinc"
+    }
+  },
+  "o9solutions.com": {
+    "name": "o9 Solutions",
+    "light": "https://media.brand.dev/a1c6a9e1-b961-43ac-aee2-b1019d331eba.jpg",
+    "dark": "https://media.brand.dev/a1c6a9e1-b961-43ac-aee2-b1019d331eba.jpg",
+    "icon": "https://media.brand.dev/a1c6a9e1-b961-43ac-aee2-b1019d331eba.jpg",
+    "title": "o9 Solutions",
+    "description": "o9 Solutions is a company that provides an analytics, AI, and knowledge-powered platform for planning and decision-making, enabling true Integrated Business Planning (IBP) for enterprises. They help companies make smarter decisions faster by putting the right information in front of the right people at the right time, driving better financial results, transparency, and productivity while promoting sustainability.",
+    "slogan": "Empowering smarter, faster decisions for sustainable business success.",
+    "primaryColor": "#7c7c7c",
+    "colors": [
+      {
+        "hex": "#7c7c7c",
+        "name": "Namara Grey"
+      },
+      {
+        "hex": "#050505",
+        "name": "Black Metal"
+      },
+      {
+        "hex": "#cbcbcb",
+        "name": "Silverback"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://o9solutions.com",
+    "socials": {
+      "x": "https://x.com/o9solutions",
+      "instagram": "https://instagram.com/o9solutions",
+      "youtube": "https://youtube.com/o9solutions",
+      "facebook": "https://facebook.com/o9solutions",
+      "linkedin": "https://linkedin.com/company/o9solutions"
+    }
+  },
+  "unilever.com": {
+    "name": "Unilever",
+    "light": "https://media.brand.dev/a5441533-69b5-446c-9418-ea4c03aa40da.png",
+    "dark": "https://media.brand.dev/a5441533-69b5-446c-9418-ea4c03aa40da.png",
+    "icon": "https://media.brand.dev/a5441533-69b5-446c-9418-ea4c03aa40da.png",
+    "title": "Unilever PLC",
+    "description": "Unilever is a global leader in fast-moving consumer goods, specializing in food, home, and personal care products. With a diverse portfolio that includes well-loved brands such as Lipton, Knorr, Dove, Axe, Hellmann’s, and Omo, as well as innovative names like Ben & Jerry’s and The Dollar Shave Club, Unilever caters to everyday needs while improving the lives of consumers and communities. The company believes in the power of purpose-driven business and is committed to making sustainable living commonplace. Unilever fosters a culture of curiosity, innovation, and mentorship, encouraging employees to challenge ideas and bring fresh perspectives to the table. With a focus on personal and professional growth, Unilever empowers its team members to channel their purpose and make a positive impact on the world. Join Unilever to be part of a pioneering team dedicated to enhancing nutrition, hygiene, and personal care, and to contribute to a better future.",
+    "slogan": "Making sustainable living commonplace with purpose-led brands that inspire.",
+    "primaryColor": "#0d0c9d",
+    "colors": [
+      {
+        "hex": "#0d0c9d",
+        "name": "Cadmium Blue"
+      },
+      {
+        "hex": "#2137c0",
+        "name": "Persian Blue"
+      },
+      {
+        "hex": "#a7afe0",
+        "name": "Maximum Blue Purple"
+      }
+    ],
+    "industry": "Consumer Packaged Goods (CPG)",
+    "website": "https://unilever.com",
+    "socials": {
+      "facebook": "https://facebook.com/unilever",
+      "x": "https://x.com/unilever",
+      "instagram": "https://instagram.com/unilever",
+      "linkedin": "https://linkedin.com/company/unilever",
+      "crunchbase": "https://crunchbase.com/organization/unilever"
+    }
+  },
+  "zoneandco.com": {
+    "name": "Zone & Co",
+    "light": "https://media.brand.dev/f8feb352-47bc-47c3-b65b-ed6798386c39.svg",
+    "dark": "https://media.brand.dev/f8feb352-47bc-47c3-b65b-ed6798386c39.svg",
+    "icon": "https://media.brand.dev/1b264e59-fce9-442c-9740-8a2a7445cd15.png",
+    "title": "Zone & Co",
+    "description": "Zone & Company Software Consulting is a global company based in Boston, MA, specializing in sales, implementations, services, and custom development for back-office excellence. With a focus on empowering finance leaders and teams, Zone provides a highly flexible platform that enhances ERP capabilities, offering visibility and control over company operations. Their unified platform seamlessly integrates with leading ERP software, catering to evolving needs like billing, revenue recognition, AP automation, and FP&A reporting. Trusted by over 3,000 customers worldwide, Zone & Co is committed to delivering real-world solutions for tangible results. They have hubs across Europe, North America, Australia, and Asia, dedicated to shaping the future of enterprise back-office management.",
+    "slogan": "Faster finance with Zone Apps - Power up your back office today!",
+    "primaryColor": "#04223b",
+    "colors": [
+      {
+        "hex": "#04223b",
+        "name": "Midnight Mirage"
+      },
+      {
+        "hex": "#cc2628",
+        "name": "Flush Mahogany"
+      },
+      {
+        "hex": "#f48c94",
+        "name": "Fruity Licious"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://zoneandco.com",
+    "socials": {
+      "linkedin": "https://linkedin.com/company/zoneandco"
+    }
+  },
+  "globalpayments.com": {
+    "name": "Global Payments",
+    "light": "https://media.brand.dev/30173e4d-08fb-48f4-a7d7-b30029ca0194.jpg",
+    "dark": "https://media.brand.dev/30173e4d-08fb-48f4-a7d7-b30029ca0194.jpg",
+    "icon": "https://media.brand.dev/30173e4d-08fb-48f4-a7d7-b30029ca0194.jpg",
+    "title": "Global Payments",
+    "description": "Global Payments is a technology and payment processing company that provides payment solutions and services to businesses and individuals. They facilitate transactions and offer various payment processing options.",
+    "slogan": "Empowering commerce worldwide with innovative payments and seamless experiences.",
+    "primaryColor": "#1d1ff4",
+    "colors": [
+      {
+        "hex": "#1d1ff4",
+        "name": "Bluebonnet"
+      },
+      {
+        "hex": "#67a1db",
+        "name": "Baja Blue"
+      }
+    ],
+    "industry": "Finance",
+    "website": "https://globalpayments.com",
+    "socials": {
+      "facebook": "https://facebook.com/globalpaymentsinc",
+      "linkedin": "https://linkedin.com/company/global-payments",
+      "x": "https://x.com/globalpayinc",
+      "youtube": "https://youtube.com/channel/ucg9hiitbhebjwjcobe8q9hq"
+    }
+  },
+  "asos.com": {
+    "name": "ASOS",
+    "light": "https://media.brand.dev/220230b3-b538-4d8a-8874-db2b25f34a79.jpg",
+    "dark": "https://media.brand.dev/220230b3-b538-4d8a-8874-db2b25f34a79.jpg",
+    "icon": "https://media.brand.dev/220230b3-b538-4d8a-8874-db2b25f34a79.jpg",
+    "title": "ASOS",
+    "description": "ASOS is an online fashion retailer that offers the latest trends in clothing, footwear, accessories, and beauty products. With a strong online presence, ASOS allows customers to shop from the comfort of their own homes and also invites them to experience their products in person at their pop-up events.",
+    "slogan": "Stay trendy, stay bold—ASOS keeps fashion moving forward.",
+    "primaryColor": "#7c7c7c",
+    "colors": [
+      {
+        "hex": "#7c7c7c",
+        "name": "Namara Grey"
+      },
+      {
+        "hex": "#080808",
+        "name": "Reversed Grey"
+      },
+      {
+        "hex": "#b5b5b5",
+        "name": "Brainstem Grey"
+      }
+    ],
+    "industry": "Retail & E-commerce",
+    "website": "https://asos.com",
+    "socials": {
+      "x": "https://x.com/asos",
+      "facebook": "https://facebook.com/asos",
+      "instagram": "https://instagram.com/asos",
+      "linkedin": "https://linkedin.com/company/61834",
+      "youtube": "https://youtube.com/asos"
+    }
+  },
+  "knorr-bremse.com": {
+    "name": "Knorr-Bremse",
+    "light": "https://media.brand.dev/a67532b5-ece1-47e8-90c3-abd0629a767b.png",
+    "dark": "https://media.brand.dev/a67532b5-ece1-47e8-90c3-abd0629a767b.png",
+    "icon": "https://media.brand.dev/6a50fc5b-e147-45fa-87fa-e7fa820ecc00.png",
+    "title": "Knorr-Bremse",
+    "description": "Knorr-Bremse Aktiengesellschaft is a global leader in the development, production, and servicing of braking and other systems for rail and commercial vehicles. The company operates in two main segments: Rail Vehicle Systems and Commercial Vehicle Systems, offering a wide range of innovative solutions and services that enhance safety and energy efficiency in transportation. With over 32,000 employees across 30 countries, Knorr-Bremse is at the forefront of mobility and transportation technologies, driving innovation and delivering high-quality products that meet the highest technological standards.",
+    "slogan": "Safety. Efficiency. Mobility.",
+    "primaryColor": "#04427e",
+    "colors": [
+      {
+        "hex": "#04427e",
+        "name": "Lost River"
+      },
+      {
+        "hex": "#7ca4bf",
+        "name": "Ocean Surf"
+      },
+      {
+        "hex": "#c0d1e0",
+        "name": "Drenched Rain"
+      }
+    ],
+    "industry": "Industrial & Energy",
+    "website": "https://knorr-bremse.com",
+    "socials": {
+      "linkedin": "https://linkedin.com/company/11887",
+      "x": "https://x.com/knorrbremseag",
+      "youtube": "https://youtube.com/user/knorrbremsegroup"
+    }
+  },
+  "blueyonder.com": {
+    "name": "Blue Yonder",
+    "light": "https://media.brand.dev/6799f16b-00a3-41ff-aab7-11ae0a5e611a.jpg",
+    "dark": "https://media.brand.dev/81a9419f-8178-4415-8b6e-7a9ebd9c36b7.svg",
+    "icon": "https://media.brand.dev/6799f16b-00a3-41ff-aab7-11ae0a5e611a.jpg",
+    "title": "Blue Yonder",
+    "description": "Blue Yonder is the premier provider of cloud-based predictive applications specifically designed for retail, offering the leading end-to-end supply chain platform. By leveraging intelligent technology, Blue Yonder enables retailers, manufacturers, and logistics providers to accurately predict, pivot, and fulfill customer demand, driving more growth, reducing waste, and enhancing customer experiences. The company's mission, encapsulated in the tagline 'Fulfill Your Potential,' focuses on empowering organizations and individuals worldwide to achieve their goals. With a commitment to diversity and inclusivity, Blue Yonder welcomes applications from all qualified candidates, ensuring a workplace where unique talents contribute to innovative solutions and improved results. Serving over 3,000 leading brands, Blue Yonder maximizes the potential of data to foster sustainable economic growth and operational excellence in the supply chain and omni-channel commerce sectors.",
+    "slogan": "Fulfill Your Potential",
+    "primaryColor": "#353d78",
+    "colors": [
+      {
+        "hex": "#353d78",
+        "name": "Good Karma"
+      },
+      {
+        "hex": "#6b6d88",
+        "name": "Dark Prince"
+      },
+      {
+        "hex": "#ccced8",
+        "name": "Light Starlight"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://blueyonder.com",
+    "socials": {
+      "instagram": "https://instagram.com/blueyonder",
+      "x": "https://x.com/blueyonder",
+      "facebook": "https://facebook.com/blueyonderpredictiveapplications",
+      "linkedin": "https://linkedin.com/company/blueyondergmbh",
+      "crunchbase": "https://crunchbase.com/organization/blue-yonder",
+      "youtube": "https://youtube.com/c/blueyonderai"
+    }
+  },
+  "pepsico.com": {
+    "name": "PepsiCo",
+    "light": "https://media.brand.dev/24043fa2-642e-4296-9a4b-09911cf91678.svg",
+    "dark": "https://media.brand.dev/24043fa2-642e-4296-9a4b-09911cf91678.svg",
+    "icon": "https://media.brand.dev/63693ea1-62ba-4d69-bd6a-1f2590d5e895.jpg",
+    "title": "PepsiCo",
+    "description": "PepsiCo is a leading global food and beverage company, recognized for its iconic brands and diverse product offerings. With a commitment to innovation, PepsiCo fosters a collaborative environment that encourages individuals to think creatively, take calculated risks, and challenge conventional norms. The company values its associates as essential contributors to building connections between people and its products, which bring joy to over 1 billion consumers daily. At PepsiCo, inclusivity is paramount; all employees have the opportunity to express themselves, grow their skills, and make a meaningful impact on society and the planet. The company invites motivated individuals to join a vibrant team dedicated to crafting a better future through innovation and sustainability. Join PepsiCo and dare to make a difference.",
+    "slogan": "Dare to make the world a better place.",
+    "primaryColor": "#054c94",
+    "colors": [
+      {
+        "hex": "#054c94",
+        "name": "Medium Electric Blue"
+      },
+      {
+        "hex": "#d6e4ec",
+        "name": "Ethereal Moonlight"
+      },
+      {
+        "hex": "#7cacbc",
+        "name": "November Skies"
+      }
+    ],
+    "industry": "Consumer Packaged Goods (CPG)",
+    "website": "https://pepsico.com",
+    "socials": {
+      "instagram": "https://instagram.com/pepsico",
+      "facebook": "https://facebook.com/pepsico",
+      "x": "https://x.com/pepsico",
+      "youtube": "https://youtube.com/pepsico",
+      "linkedin": "https://linkedin.com/company/pepsico",
+      "crunchbase": "https://crunchbase.com/organization/pepsico"
+    }
+  },
+  "kimballelectronics.com": {
+    "name": "Kimball Electronics",
+    "light": "https://media.brand.dev/71c88161-36fa-4936-a5da-8c6ce31831f7.png",
+    "dark": "https://media.brand.dev/8de64feb-aaaa-430b-ab06-df1f040c3b3a.png",
+    "icon": "https://media.brand.dev/71c88161-36fa-4936-a5da-8c6ce31831f7.png",
+    "title": "Kimball Electronics",
+    "description": "Kimball Electronics is a prominent global contract electronics manufacturer specializing in durable goods for the medical, automotive, and industrial sectors. The company is dedicated to putting customers at the forefront of its operations, ensuring that its services touch everyday life through the diverse markets it serves. With a strong reputation for excellence, Kimball Electronics fosters a high-performance culture centered on quality, reliability, value, speed, and ethical conduct. Employees are part of a collaborative environment that promotes personal, professional, and financial growth while contributing to customer success. As a leading Electronics Manufacturing Services (EMS) provider, Kimball Electronics offers comprehensive manufacturing, engineering, supply chain, design, testing, and regulatory support to meet the needs of clients worldwide, positioning itself as a crucial partner in the electronics industry.",
+    "slogan": "Your trusted partner in global electronics manufacturing solutions.",
+    "primaryColor": "#cd2c37",
+    "colors": [
+      {
+        "hex": "#cd2c37",
+        "name": "Mars Red"
+      },
+      {
+        "hex": "#de8a94",
+        "name": "Ruddy Pink"
+      },
+      {
+        "hex": "#8c948c",
+        "name": "Renegade"
+      }
+    ],
+    "industry": "Industrial & Energy",
+    "website": "https://kimballelectronics.com",
+    "socials": {
+      "facebook": "https://facebook.com/kimballelectronics",
+      "instagram": "https://instagram.com/kimball_electronics",
+      "x": "https://x.com/keikimball",
+      "linkedin": "https://linkedin.com/company/kimball-electronics-group",
+      "crunchbase": "https://crunchbase.com/organization/kimball-electronics-2",
+      "youtube": "https://youtube.com/channel/ucs-xlal2mreikesj-hs3ydq"
+    }
+  },
+  "pfizer.com": {
+    "name": "Pfizer",
+    "light": "https://media.brand.dev/82ae2e9b-65fa-4d90-949f-121c209790cc.png",
+    "dark": "https://media.brand.dev/82ae2e9b-65fa-4d90-949f-121c209790cc.png",
+    "icon": "https://media.brand.dev/a0c818c8-d85d-4cc1-94de-be12e3c5a135.png",
+    "title": "Pfizer",
+    "description": "Pfizer is a leading biopharmaceutical company dedicated to providing affordable access to safe and effective medicines and healthcare services. With a rich history spanning 175 years of scientific innovation, Pfizer focuses on delivering groundbreaking therapies that significantly enhance patient lives and redefine healthcare. Committed to pushing the boundaries of medical science, the company is actively developing the next generation of cancer treatments, making significant strides in oncology. Pfizer also emphasizes transparency and understanding, offering resources to educate the public on crucial topics like biologics and biosimilars. With a mission to continue innovating and improving healthcare, Pfizer invites everyone to follow their progress and be part of the journey toward better health outcomes.",
+    "slogan": "Innovative therapies that change the face of healthcare.",
+    "primaryColor": "#139be0",
+    "colors": [
+      {
+        "hex": "#139be0",
+        "name": "Out of the Blue"
+      },
+      {
+        "hex": "#7dd4f4",
+        "name": "Kul Sharif Blue"
+      },
+      {
+        "hex": "#094ee5",
+        "name": "Merchant Marine Blue"
+      }
+    ],
+    "industry": "Healthcare",
+    "website": "https://pfizer.com",
+    "socials": {
+      "x": "https://x.com/pfizer",
+      "facebook": "https://facebook.com/pfizer",
+      "youtube": "https://youtube.com/pfizer",
+      "linkedin": "https://linkedin.com/company/pfizer",
+      "crunchbase": "https://crunchbase.com/organization/pfizer",
+      "instagram": "https://instagram.com/pfizerinc"
+    }
+  },
+  "zeiss.com": {
+    "name": "ZEISS",
+    "light": "https://media.brand.dev/9861c5bc-332b-4316-a63c-0aab8f43adc1.svg",
+    "dark": "https://media.brand.dev/9861c5bc-332b-4316-a63c-0aab8f43adc1.svg",
+    "icon": "https://media.brand.dev/31d3eb25-da43-444e-8784-8659433e4152.png",
+    "title": "ZEISS",
+    "description": "ZEISS is a global technology leader in optics and optoelectronics, operating in four segments: Semiconductor Manufacturing Technology, Industrial Quality & Research, Medical Technology, and Consumer Markets. With over 46,000 employees across 50 countries, the company is headquartered in Oberkochen, Germany, and is owned by the Carl Zeiss Foundation. ZEISS generates annual revenue of around 11 billion euros and is a leading manufacturer of optical systems, industrial measurements, and medical devices.",
+    "slogan": "We are a global technology leader advancing the world of optics.",
+    "primaryColor": "#1a218e",
+    "colors": [
+      {
+        "hex": "#1a218e",
+        "name": "Celestial Indigo"
+      },
+      {
+        "hex": "#8494dc",
+        "name": "Portage"
+      },
+      {
+        "hex": "#fc04cc",
+        "name": "Fuchsia Flame"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://zeiss.com",
+    "socials": {
+      "facebook": "https://facebook.com/zeissgroup",
+      "x": "https://x.com/zeiss_group",
+      "linkedin": "https://linkedin.com/company/938659",
+      "instagram": "https://instagram.com/zeissgroup",
+      "youtube": "https://youtube.com/user/zeissgroup"
+    }
+  },
+  "mckesson.com": {
+    "name": "McKesson",
+    "light": "https://media.brand.dev/a16f253e-1e21-4624-9ddc-da97fe4f91fb.png",
+    "dark": "https://media.brand.dev/84e5f006-ae22-4145-aa1a-54a2fdf51a0b.png",
+    "icon": "https://media.brand.dev/8275586e-cc2a-44cf-8a28-588efed19320.png",
+    "title": "McKesson Corporation",
+    "description": "McKesson Corporation is a leading global healthcare organization dedicated to 'Advancing Health Outcomes For All.' The company specializes in the distribution of medical supplies, information technology, and care management products and services. With a commitment to improving quality care, McKesson collaborates with biopharma companies, healthcare providers, pharmacies, manufacturers, and governments to enhance accessibility and affordability in healthcare. The organization empowers its workforce to adopt a growth mindset, ensuring they deliver excellence for customers and communities alike. Through its innovative solutions, McKesson strives to create better health outcomes, inspire employees, and contribute positively to the environment. By touching virtually every aspect of health, McKesson plays an integral role in improving care across various settings.",
+    "slogan": "Advancing Health Outcomes For All",
+    "primaryColor": "#064874",
+    "colors": [
+      {
+        "hex": "#064874",
+        "name": "Broadwater Blue"
+      },
+      {
+        "hex": "#789cbc",
+        "name": "Eiger Nordwand"
+      },
+      {
+        "hex": "#bcc1b9",
+        "name": "Silky Green"
+      }
+    ],
+    "industry": "Healthcare",
+    "website": "https://mckesson.com",
+    "socials": {
+      "x": "https://x.com/mckesson",
+      "facebook": "https://facebook.com/mckessoncorporation",
+      "linkedin": "https://linkedin.com/company/mckesson",
+      "crunchbase": "https://crunchbase.com/organization/mckesson",
+      "instagram": "https://instagram.com/mckessoncorporation"
+    }
+  },
+  "roadsurfer.com": {
+    "name": "Roadsurfer",
+    "light": "https://media.brand.dev/233a761d-5980-424a-986d-d2e950094b1c.svg",
+    "dark": "https://media.brand.dev/233a761d-5980-424a-986d-d2e950094b1c.svg",
+    "icon": "https://media.brand.dev/22035b83-d3bc-4dee-b819-7ff9aa8d7032.png",
+    "title": "Roadsurfer",
+    "description": "roadsurfer is a leading expert in campervan travel, offering a range of colourful campervans for rental, subscription, and sale, as well as a platform for discovering unique camping spots. Founded in 2016 and based in Munich, the company operates in 14 European countries and is expanding to North America, with a fleet of nearly 8,500 campers from top manufacturers like VW and Mercedes Benz. roadsurfer provides a 'ready-to-go' camping experience with flexible booking options, unlimited free kilometres, and the latest campervan models, making it a one-stop-shop for outdoor enthusiasts looking to rent a campervan and explore new destinations.",
+    "slogan": "Explore freely with roadsurfer's colorful campervans across Europe and beyond.",
+    "primaryColor": "#6bc0bb",
+    "colors": [
+      {
+        "hex": "#6bc0bb",
+        "name": "Tropic Tide"
+      },
+      {
+        "hex": "#394e60",
+        "name": "Blue Hue"
+      },
+      {
+        "hex": "#e5e4e4",
+        "name": "Grey Whisper"
+      }
+    ],
+    "industry": "Hospitality & Tourism",
+    "website": "https://roadsurfer.com",
+    "socials": {
+      "instagram": "https://instagram.com/roadsurfer",
+      "facebook": "https://facebook.com/roadsurferus",
+      "linkedin": "https://linkedin.com/company/roadsurfer-gmbh",
+      "youtube": "https://youtube.com/channel/uciuladehvygmqthwfwee4gg",
+      "x": "https://x.com/roadsurfercom"
+    }
+  },
+  "qcells.com": {
+    "name": "Qcells",
+    "light": "https://media.brand.dev/ff752c86-0b4b-49bd-86ce-437e8001b1db.svg",
+    "dark": "https://media.brand.dev/ff752c86-0b4b-49bd-86ce-437e8001b1db.svg",
+    "icon": "https://media.brand.dev/521a2e91-c693-4502-840e-fa10eec7cabe.png",
+    "title": "Qcells",
+    "description": "Qcells is a leading solar manufacturer and complete energy solutions provider, offering high-performance solar products, energy storage, and downstream project business. Headquartered in Seoul, South Korea, with global operations, Qcells provides excellent services and long-term partnerships to customers in utility, commercial, governmental, and residential markets, driving a brighter and greener future through cutting-edge solar technology and sustainable energy solutions.",
+    "slogan": "Unleash the power of cutting-edge solar technology",
+    "primaryColor": "#21aec4",
+    "colors": [
+      {
+        "hex": "#21aec4",
+        "name": "Lago Blue"
+      },
+      {
+        "hex": "#0443ad",
+        "name": "Indian Peafowl"
+      },
+      {
+        "hex": "#aae6ce",
+        "name": "Tropical"
+      }
+    ],
+    "industry": "Industrial & Energy",
+    "website": "https://qcells.com",
+    "socials": {
+      "x": "https://x.com/qcells_na",
+      "instagram": "https://instagram.com/qcells.na",
+      "facebook": "https://facebook.com/qcells.na",
+      "linkedin": "https://linkedin.com/company/qcells-northamerica",
+      "youtube": "https://youtube.com/c/qcellsnorthamerica"
+    }
+  },
+  "bmwgroup.com": {
+    "name": "BMW Group",
+    "light": "https://media.brand.dev/b599ff06-b3ec-4719-8724-d80b0232f556.svg",
+    "dark": "https://media.brand.dev/b599ff06-b3ec-4719-8724-d80b0232f556.svg",
+    "icon": "https://media.brand.dev/99c80cdf-722d-4b90-b2e2-1b2c06bba048.jpg",
+    "title": "BMW Group",
+    "description": "The BMW Group is a global leader in the premium automobile and motorcycle manufacturing sector, representing four iconic brands: BMW, MINI, Rolls-Royce, and BMW Motorrad. With a robust production network spanning over 30 sites worldwide and a sales presence in more than 140 countries, the company continues to make significant impacts in the automotive industry. In 2024, the BMW Group achieved impressive sales figures with over 2.45 million passenger vehicles and more than 210,000 motorcycles sold globally. The company places a strong emphasis on long-term thinking and sustainability, ensuring that responsible practices are integrated into every aspect of their operations, from supply chain management to end-of-life product handling. With a dedicated workforce of approximately 154,950 employees, the BMW Group prioritizes the premium experience and sustainability, appealing to discerning customers around the world.",
+    "slogan": "Leading premium automobiles and motorcycles with a commitment to sustainability.",
+    "primaryColor": "#6c6c6c",
+    "colors": [
+      {
+        "hex": "#6c6c6c",
+        "name": "Dove Grey"
+      },
+      {
+        "hex": "#06677f",
+        "name": "Porpoise Place"
+      },
+      {
+        "hex": "#7bb4bc",
+        "name": "Aqua Blue"
+      }
+    ],
+    "industry": "Automotive & Transportation",
+    "website": "https://bmwgroup.com",
+    "socials": {
+      "facebook": "https://facebook.com/bmwgroup",
+      "x": "https://x.com/bmwgroup",
+      "instagram": "https://instagram.com/bmwgroup",
+      "linkedin": "https://linkedin.com/company/bmw-group",
+      "youtube": "https://youtube.com/bmwgroupview"
+    }
+  },
+  "orange.com": {
+    "name": "Orange",
+    "light": "https://media.brand.dev/4be9d37e-36be-4d2f-a298-2b70e8dd06f1.png",
+    "dark": "https://media.brand.dev/4be9d37e-36be-4d2f-a298-2b70e8dd06f1.png",
+    "icon": "https://media.brand.dev/4be9d37e-36be-4d2f-a298-2b70e8dd06f1.png",
+    "title": "Orange",
+    "description": "Orange is a prominent telecommunications operator and digital service provider, recognized globally for its commitment to network management and data ethics. With revenues of 39.7 billion euros in 2023 and a workforce of 128,000 employees as of June 2024, Orange serves a vast customer base of 285 million across 26 countries, including 246 million mobile customers and 21 million fixed broadband subscribers. The company is also a key player in providing IT and telecommunication services to multinational enterprises through its Orange Business brand. In February 2023, Orange introduced its strategic initiative 'Lead the Future,' which emphasizes responsibility, efficiency, and network excellence to enhance service quality and reinforce its leadership in the telecommunications sector.",
+    "slogan": "Lead the Future with Excellence in Telecommunications and Digital Services",
+    "primaryColor": "#fc6404",
+    "colors": [
+      {
+        "hex": "#fc6404",
+        "name": "Blaze Orange"
+      },
+      {
+        "hex": "#fcb47c",
+        "name": "Go Go Mango"
+      },
+      {
+        "hex": "#040404",
+        "name": "Armor Wash"
+      }
+    ],
+    "industry": "Telecommunications",
+    "website": "https://orange.com",
+    "socials": {
+      "facebook": "https://facebook.com/orange",
+      "instagram": "https://instagram.com/orange",
+      "x": "https://x.com/orange",
+      "tiktok": "https://tiktok.com/@orange",
+      "linkedin": "https://linkedin.com/company/orange",
+      "crunchbase": "https://crunchbase.com/organization/orange"
+    }
+  },
+  "dentsu.com": {
+    "name": "Dentsu",
+    "light": "https://media.brand.dev/71219bf5-1039-45be-a448-b14fd9cd36f3.jpg",
+    "dark": "https://media.brand.dev/a98b37eb-b52d-4580-8c9c-66aabd67de4a.png",
+    "icon": "https://media.brand.dev/71219bf5-1039-45be-a448-b14fd9cd36f3.jpg",
+    "title": "Dentsu",
+    "description": "Dentsu is a French communication group that innovates and pushes the boundaries of the industry. As a mission-driven company, Dentsu provides integrated communication solutions through its various agencies and expertise, including media, creative, and data-driven services. With a focus on sustainable and transformative growth, Dentsu aims to be a leader in the communication industry, harnessing the power of technology and data to drive business success.",
+    "slogan": "Innovating for Impact, Harmonious Growth, and Sustainable Brand Success",
+    "primaryColor": "#747474",
+    "colors": [
+      {
+        "hex": "#747474",
+        "name": "Bank Vault"
+      },
+      {
+        "hex": "#1a1a1a",
+        "name": "Eerie Black"
+      },
+      {
+        "hex": "#e2e2e2",
+        "name": "Jupiter"
+      }
+    ],
+    "industry": "Professional Services & Agencies",
+    "website": "https://dentsu.com",
+    "socials": {
+      "facebook": "https://facebook.com/globalmindagency",
+      "instagram": "https://instagram.com/dentsuusa",
+      "linkedin": "https://linkedin.com/company/dentsuintl",
+      "x": "https://x.com/dentsuusa",
+      "youtube": "https://youtube.com/channel/uclxlw7t0ox7adwrlv0p3dyg"
+    }
+  },
+  "voids.ai": {
+    "name": "VOIDS",
+    "light": "https://media.brand.dev/b2e51e31-a11a-4d94-aa31-2f5c570cc640.svg",
+    "dark": "https://media.brand.dev/799510b4-28a1-426a-b07a-b00d8c4bf6fa.png",
+    "icon": "https://media.brand.dev/c0239ca3-024d-46e1-94fd-cae02c412b7d.png",
+    "title": "Voids",
+    "description": "VOIDS is an innovative AI-powered company that empowers e-commerce businesses to compete effectively with larger rivals. By providing advanced demand forecasting and automation solutions, VOIDS enables small to medium-sized e-commerce enterprises (SMEs) to optimize their operations, predict demand accurately, and maximize profitability. With VOIDS, businesses can automate precise demand forecasting, detect potential risks, and take proactive measures to stay ahead of the competition.",
+    "slogan": "Automate demand forecasting, detect risks, and boost your profitability effortlessly.",
+    "primaryColor": "#9650e8",
+    "colors": [
+      {
+        "hex": "#9650e8",
+        "name": "Navy Purple"
+      },
+      {
+        "hex": "#6097da",
+        "name": "Little Boy Blue"
+      },
+      {
+        "hex": "#243c6c",
+        "name": "Limoges"
+      }
+    ],
+    "industry": "Technology",
+    "website": "https://voids.ai",
+    "socials": {
+      "linkedin": "https://linkedin.com/company/v-o-i-d-s",
+      "x": "https://x.com/VectorEminent",
+      "crunchbase": "https://crunchbase.com/organization/voids-5df5"
+    }
+  },
+
+  "telekom.com": {
+    "name": "Deutsche Telekom",
+    "title": "Deutsche Telekom",
+    "description": "Deutsche Telekom AG is a leading integrated telecommunications company providing a wide range of services including fixed-network and mobile voice and data communication, internet services, and ICT systems. With a presence in 34 countries, the company serves 242 million mobile customers and 22 million broadband customers.",
+    "slogan": "Connecting your world",
+    "primaryColor": "#ffffff",
+    "colors": [
+      {
+        "hex": "#ec048c",
+        "name": "Feasty Fuchsia"
+      },
+      {
+        "hex": "#f462b7",
+        "name": "Crumbly Lipstick"
+      },
+      {
+        "hex": "#d52a7e",
+        "name": "Highlighter Lilac"
+      }
+    ],
+    "light": "https://media.brand.dev/121ebecb-6106-433f-9d9f-9d15dccb9eb4.svg",
+    "dark": null,
+    "icon": "https://media.brand.dev/121ebecb-6106-433f-9d9f-9d15dccb9eb4.svg",
+    "industry": "Telecommunications",
+    "website": "https://telekom.com",
+    "socials": {
+      "facebook": "https://facebook.com/deutschetelekom",
+      "instagram": "https://instagram.com/deutschetelekom",
+      "linkedin": "https://linkedin.com/company/1593",
+      "x": "https://x.com/deutschetelekom",
+      "youtube": "https://youtube.com/channel/uct5ngfcsxqvqlny2ydylc_g"
+    }
+  },
+  "dice.com": {
+    "name": "Dice",
+    "title": "Dice",
+    "description": "Dice is a job-searching platform for technology professionals, connecting tech talent with recruiters and hiring organizations. It provides a career marketplace with job listings, profiles, and engagement tools, offering personalized experiences for both employers and candidates.",
+    "slogan": "Your future in tech starts here",
+    "primaryColor": "#040404",
+    "colors": [
+      {
+        "hex": "#040404",
+        "name": "Armor Wash"
+      },
+      {
+        "hex": "#cc0505",
+        "name": "Rebellion Red"
+      },
+      {
+        "hex": "#e47c7c",
+        "name": "Lively Coral"
+      }
+    ],
+    "light": "https://media.brand.dev/97ec3019-34f1-496e-b132-76c84a02380f.svg",
+    "dark": null,
+    "icon": "https://media.brand.dev/33b52b79-99c3-4a76-9862-c2f437832f5a.png",
+    "industry": "Professional Services & Agencies",
+    "website": "https://dice.com",
+    "socials": {
+      "facebook": "https://facebook.com/dice",
+      "x": "https://x.com/dicetechjobs",
+      "linkedin": "https://linkedin.com/company/dice",
+      "instagram": "https://instagram.com/dicedotcom",
+      "youtube": "https://youtube.com/dice"
+    }
+  },
+  "openai.com": {
+    "name": "OpenAI",
+    "title": "OpenAI",
+    "description": "OpenAI is an AI research and deployment company dedicated to ensuring that artificial general intelligence benefits humanity. They conduct research and implement machine learning to achieve their mission, prioritizing safety, human needs, and diversity.",
+    "slogan": "Benefiting all of humanity through AI",
+    "primaryColor": "#ffffff",
+    "colors": [
+      {
+        "hex": "#040404",
+        "name": "Armor Wash"
+      },
+      {
+        "hex": "#7c7c7c",
+        "name": "Namara Grey"
+      },
+      {
+        "hex": "#cdcdcd",
+        "name": "Compact Disc Grey"
+      }
+    ],
+    "light": "https://media.brand.dev/38180991-da51-46ca-93bc-35a1d55359a6.svg",
+    "dark": "https://media.brand.dev/191499c8-5db5-442e-8e60-5adf5b2890e2.svg",
+    "icon": "https://media.brand.dev/528221cd-ca27-4f48-9eb7-02eadcc327bb.svg",
+    "industry": "Technology",
+    "website": "https://openai.com",
+    "socials": {
+      "x": "https://x.com/openai",
+      "instagram": "https://instagram.com/openai",
+      "youtube": "https://youtube.com/openai",
+      "tiktok": "https://tiktok.com/@openai",
+      "github": "https://github.com/openai",
+      "facebook": "https://facebook.com/openai",
+      "linkedin": "https://linkedin.com/company/openai"
+    }
+  },
+  "analog.com": {
+    "name": "Analog Devices",
+    "title": "Analog Devices",
+    "description": "Analog Devices is a prominent global company specializing in the design and production of analog, mixed signal, and digital signal processing (DSP) integrated circuits. With a commitment to innovation, the company addresses complex engineering challenges across various industries by providing high-performance solutions that enhance functionality and efficiency.",
+    "slogan": "Solving tough engineering challenges with advanced analog solutions.",
+    "primaryColor": "#076fbc",
+    "colors": [
+      {
+        "hex": "#076fbc",
+        "name": "French Blue"
+      },
+      {
+        "hex": "#78b4dc",
+        "name": "Pacific Harbour"
+      }
+    ],
+    "light": null,
+    "dark": null,
+    "icon": "https://media.brand.dev/88d9dc1b-d72c-444c-94e6-287ae8a64865.png",
+    "industry": "Technology",
+    "website": "https://analog.com",
+    "socials": {}
+  },
+  "couture.ai": {
+    "name": "Couture AI",
+    "title": "Couture AI",
+    "description": "Couture.ai is a full-stack artificial intelligence platform that empowers enterprises to enhance omnichannel experiences. It revolutionizes fashion, beauty, and retail with AI-powered demand forecasting, inventory optimization, and personalized shopping experiences.",
+    "slogan": "Transforming Retail with Advanced AI for Omnichannel Excellence",
+    "primaryColor": "#2c2c2c",
+    "colors": [
+      {
+        "hex": "#2c2c2c",
+        "name": "Shoe Wax"
+      },
+      {
+        "hex": "#7c7c7c",
+        "name": "Namara Grey"
+      },
+      {
+        "hex": "#090909",
+        "name": "Badab Black Wash"
+      }
+    ],
+    "light": "https://media.brand.dev/c5136c76-4413-461b-8ebe-aec02483a7a7.svg",
+    "dark": null,
+    "icon": "https://media.brand.dev/fcb7cf08-41b9-43cc-a9a8-4521a6ec6909.png",
+    "industry": "Technology",
+    "website": "https://couture.ai",
+    "socials": {
+      "facebook": "https://facebook.com/coutureai",
+      "x": "https://x.com/couture_ai",
+      "linkedin": "https://linkedin.com/company/couture.ai",
+      "crunchbase": "https://crunchbase.com/organization/couture-ai",
+      "youtube": "https://youtube.com/@coutureai"
+    }
+  },
+  "gthq.org": {
+    "name": "GTHQ",
+    "title": "GTHQ",
+    "description": "GTHQ is an organization that promotes diversity and inclusion through various forms of art, including music, theater, and performance. They provide a platform for artists to showcase their work and connect with others who share similar interests.",
+    "slogan": "Empowering Diversity, Inclusion, and Creative Expression for a Better Future",
+    "primaryColor": "#000000",
+    "colors": [
+      {
+        "hex": "#ffffff",
+        "name": "White"
+      }
+    ],
+    "light": null,
+    "dark": "https://media.brand.dev/a403f4e2-efcb-4300-9bba-b3f497ed8b0e.png",
+    "icon": null,
+    "industry": "Lifestyle & Leisure",
+    "website": "https://gthq.org",
+    "socials": {}
+  }
+}

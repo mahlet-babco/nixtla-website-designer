@@ -1,0 +1,14 @@
+/* ================================================================
+   COMPONENTS — BEM classes for shared component styling.
+   Block__Element naming. One section per component.
+   ================================================================ */
+
+@import "./components/buttons.css";
+@import "./components/article.css";
+@import "./components/tables.css";
+@import "./components/awards.css";
+@import "./components/stats-list.css";
+@import "./components/feature-list.css";
+@import "./components/expandable-list.css";
+@import "./components/card.css";
+@import "./components/dashboard.css";

@@ -1,0 +1,53 @@
+/* ================================================================
+   Awards
+   src/shared/components/company/g2/AwardBadge
+   Laurel wreath badge system. Text is fluid via clamp().
+   ================================================================ */
+
+.award-title {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: clamp(0.6rem, 1.5vw, 0.85rem);
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--ink);
+}
+
+.award-subtitle {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: clamp(0.5rem, 1.2vw, 0.75rem);
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--ink);
+}
+
+.award-caption {
+  font-family: var(--font-sans);
+  font-size: 8rem;
+  color: var(--ink);
+  text-align: center;
+  margin: 0;
+}
+
+.wreath-filter {
+  filter: brightness(0);
+}
+.dark .wreath-filter {
+  filter: brightness(0) invert(1);
+}
+
+@media (min-width: 1400px) {
+  .award-title {
+    font-size: clamp(0.7rem, 1.5vw, 0.95rem);
+    letter-spacing: 0.08em;
+  }
+  .award-subtitle {
+    font-size: clamp(0.6rem, 1.2vw, 0.85rem);
+    letter-spacing: 0.08em;
+  }
+}

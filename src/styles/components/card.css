@@ -1,0 +1,116 @@
+/* Content Card — src/shared/components/content-card/card.tsx */
+
+/* Base container */
+.card {
+  @apply flex flex-col overflow-hidden;
+}
+
+/* Media area */
+.card__logo {
+  @apply absolute object-contain h-auto brightness-0 invert;
+}
+
+.card__icon-wrapper {
+  @apply w-24 h-24 bg-white dark:bg-black flex items-center justify-center;
+}
+
+.card__icon {
+  @apply w-16 h-16 object-contain dark:invert;
+}
+
+/* Stats section (Customer variant) */
+.card__stats-header {
+  @apply border-t border-border mt-10;
+}
+
+.card__stat-row {
+  @apply flex items-baseline gap-2 py-5 border-b border-border;
+}
+
+.card__result {
+  @apply text-lg font-dot-gothic;
+}
+
+.card__caption {
+  @apply text-md lowercase font-sans ml-2;
+}
+
+/* Layout section wrappers */
+.card__content--default {
+  @apply flex-1 flex flex-col pt-10 pr-7.5;
+}
+
+.card__content--editorial {
+  @apply flex-1 flex flex-col pt-2 lg:pt-6;
+}
+
+.card__content--customer {
+  @apply flex flex-col pt-9 pr-8;
+}
+
+/* Typography elements */
+.card__title {
+  @apply text-lg;
+}
+
+.card__title--editorial {
+  @apply my-6 pl-2 pr-7.5 line-clamp-3;
+}
+
+.card__eyebrow {
+  @apply eyebrow-sm pl-2 pb-2;
+}
+
+.card__body {
+  @apply text-sm;
+}
+
+.card__body--default {
+  @apply mt-8;
+}
+
+.card__body--editorial {
+  @apply pl-2 pr-7.5;
+}
+
+/* Footer layout */
+.card__footer-wrapper {
+  @apply flex flex-row items-center justify-start mt-auto;
+}
+
+.card__footer {
+  @apply flex flex-nowrap items-center gap-2 mt-auto overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden pt-8 h-full;
+}
+
+.card__footer:has([data-slot="badge"] ~ [data-slot="badge"]) > [data-slot="badge"]:last-child {
+  @apply hidden lg:inline-flex;
+}
+
+.card__footer--editorial {
+  @apply pt-8 pb-10 pl-2 pr-7.5;
+}
+
+.card__footer--customer {
+  @apply pt-10;
+}
+
+.card__footer--carousel {
+  @apply overflow-hidden;
+}
+
+/* Interactive elements */
+.card__action {
+  @apply eyebrow-sm shrink-0 px-3 rounded-none;
+}
+
+.card__action--default {
+  @apply h-7;
+}
+
+.card__action--editorial {
+  @apply px-2;
+}
+
+.card__tag--editorial {
+  @apply h-full;
+}

@@ -1,0 +1,298 @@
+name: Visual Regression
+
+on:
+  push:
+    branches: [main, development]
+  pull_request:
+    # Runs on all PRs
+
+permissions:
+  contents: write      # push comparison images to visual-regression-images branch
+  pull-requests: write # post/delete PR comments
+
+jobs:
+  visual-diff:
+    name: Visual Regression Check
+    runs-on: ubuntu-latest
+    env:
+      NEXT_PUBLIC_BLOG_URL: ${{ vars.NEXT_PUBLIC_BLOG_URL || 'https://nixtla-blog.vercel.app' }}
+      NEXT_PUBLIC_SUPABASE_URL: ${{ vars.NEXT_PUBLIC_SUPABASE_URL || '' }}
+      NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ vars.NEXT_PUBLIC_SUPABASE_ANON_KEY || '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: oven-sh/setup-bun@v2
+
+      - name: Cache bun deps
+        uses: actions/cache@v4
+        with:
+          path: ~/.bun/install/cache
+          key: bun-${{ runner.os }}-${{ hashFiles('bun.lockb') }}
+          restore-keys: bun-${{ runner.os }}-
+
+      - name: Install deps
+        run: bun install
+
+      - name: Cache Next.js build
+        uses: actions/cache@v4
+        with:
+          path: .next/cache
+          key: nextjs-${{ runner.os }}-${{ hashFiles('bun.lockb') }}-${{ hashFiles('src/**/*') }}
+          restore-keys: |
+            nextjs-${{ runner.os }}-${{ hashFiles('bun.lockb') }}-
+            nextjs-${{ runner.os }}-
+
+      - name: Build app
+        run: bun run build
+
+      - name: Cache Playwright
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('bun.lockb') }}
+          restore-keys: playwright-${{ runner.os }}-
+
+      - name: Install Playwright browsers
+        run: bunx playwright install chromium --with-deps
+
+      # ── Resolve the base-branch URL to use as visual baseline ───────────────
+      # PRs targeting main   → https://www.nixtla.io (no bypass)
+      # PRs targeting other  → https://web-git-{slug}.nixtla.dev (bypass header)
+      - name: Compute baseline URL
+        id: baseline
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            BASE_BRANCH="${{ github.base_ref }}"
+          else
+            BASE_BRANCH="${{ github.ref_name }}"
+          fi
+
+          if [ "$BASE_BRANCH" = "main" ]; then
+            echo "url=https://www.nixtla.io"     >> "$GITHUB_OUTPUT"
+            echo "needs_bypass=false"             >> "$GITHUB_OUTPUT"
+            echo "label=main · nixtla.io"         >> "$GITHUB_OUTPUT"
+          else
+            SLUG=$(echo "$BASE_BRANCH" \
+              | tr '[:upper:]' '[:lower:]' \
+              | sed 's/[^a-z0-9]/-/g' \
+              | sed 's/^-\+//; s/-\+$//' \
+              | cut -c1-63)
+            echo "url=https://web-git-${SLUG}.nixtla.dev"                     >> "$GITHUB_OUTPUT"
+            echo "needs_bypass=true"                                            >> "$GITHUB_OUTPUT"
+            echo "label=${BASE_BRANCH} · web-git-${SLUG}.nixtla.dev"          >> "$GITHUB_OUTPUT"
+          fi
+
+      # ── Screenshot the BASE BRANCH (what we are merging into) ───────────────
+      # These become the "before" snapshots stored in snapshots.spec.ts-snapshots/.
+      - name: Screenshot base branch
+        env:
+          BASELINE_URL: ${{ steps.baseline.outputs.url }}
+          VERCEL_AUTOMATION_BYPASS_SECRET: ${{ steps.baseline.outputs.needs_bypass == 'true' && secrets.VERCEL_AUTOMATION_BYPASS_SECRET || '' }}
+        run: |
+          BASELINE_URL="${BASELINE_URL}" \
+            bunx playwright test \
+              --config=playwright.visual.config.ts \
+              --update-snapshots
+
+      # ── Screenshot the PR BRANCH (local build) and compare ──────────────────
+      # Playwright writes *-actual.png and *-diff.png next to each baseline when
+      # a page differs: e.g. homepage-desktop-light-linux-actual.png + -diff.png.
+      - name: Screenshot PR branch and compare
+        id: compare
+        run: |
+          set +e
+          bunx playwright test \
+            --config=playwright.visual.config.ts \
+            --reporter=line \
+            2>&1 | tee visual-results.txt
+          exit 0
+
+      # ── Collect diff images and stage them for PR comment ───────────────────
+      - name: Collect diff images
+        id: collect
+        if: always()
+        shell: bash
+        run: |
+          SNAPS="e2e/visual-regression/snapshots.spec.ts-snapshots"
+          OUT="/tmp/vr-images"
+          mkdir -p "$OUT"
+
+          changed=""
+          count=0
+
+          for diff_file in "${SNAPS}"/*-diff.png; do
+            [ -f "$diff_file" ] || continue
+
+            # e.g. "homepage-desktop-light-linux-diff.png"
+            base=$(basename "$diff_file" "-diff.png")  # → "homepage-desktop-light-linux"
+            actual="${SNAPS}/${base}-actual.png"
+            expected="${SNAPS}/${base}.png"             # the baseline (before)
+
+            [ -f "$actual" ] && [ -f "$expected" ] || continue
+
+            # Strip the OS platform suffix to get a clean snapshot name
+            snap=$(echo "$base" | sed 's/-linux$//; s/-darwin$//; s/-win32$//')
+
+            cp "$expected" "$OUT/${snap}-before.png"
+            cp "$actual"   "$OUT/${snap}-after.png"
+            cp "$diff_file" "$OUT/${snap}-diff.png"
+
+            changed="${changed}${snap},"
+            count=$((count+1))
+          done
+
+          echo "changed=${changed%,}" >> "$GITHUB_OUTPUT"
+          echo "count=${count}"       >> "$GITHUB_OUTPUT"
+
+      # ── Push comparison images to visual-regression-images branch ───────────
+      # Images are hosted here so they can be embedded directly in PR comments
+      # via raw.githubusercontent.com URLs (GitHub proxies these for private repos).
+      - name: Publish images to artifacts branch
+        id: publish
+        if: always() && github.event_name == 'pull_request' && steps.collect.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          PR="${{ github.event.pull_request.number }}"
+          ARTIFACTS_BRANCH="visual-regression-images"
+          SRC="/tmp/vr-images"
+          TREE="/tmp/vr-tree"
+
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --global user.name  "github-actions[bot]"
+
+          # Bootstrap a fresh clone pointed at the artifacts branch
+          mkdir -p "$TREE"
+          cd "$TREE"
+          git init -q
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+
+          if git fetch --no-tags --depth=1 origin "$ARTIFACTS_BRANCH" 2>/dev/null; then
+            git checkout -b "$ARTIFACTS_BRANCH" "origin/$ARTIFACTS_BRANCH"
+          else
+            # First time: create an orphan branch with no history
+            git checkout --orphan "$ARTIFACTS_BRANCH"
+            git rm -rf . 2>/dev/null || true
+          fi
+
+          # Replace this PR's directory entirely with fresh images
+          rm -rf "pr-${PR}"
+          mkdir -p "pr-${PR}"
+          cp "$SRC"/*.png "pr-${PR}/"
+
+          git add "pr-${PR}"
+          git commit -m "vr: pr-${PR} run-${{ github.run_id }}"
+          git push origin "HEAD:${ARTIFACTS_BRANCH}"
+
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          cd "${{ github.workspace }}"
+
+      # ── Post (or refresh) the visual regression PR comment ──────────────────
+      # Deletes all old visual-regression comments for this PR, then creates a
+      # fresh one with before/after/diff inline images for each changed page.
+      - name: Post visual regression PR comment
+        uses: actions/github-script@v7
+        if: always() && github.event_name == 'pull_request'
+        env:
+          CHANGED:        ${{ steps.collect.outputs.changed }}
+          COUNT:          ${{ steps.collect.outputs.count }}
+          BASELINE_LABEL: ${{ steps.baseline.outputs.label }}
+          BASELINE_URL:   ${{ steps.baseline.outputs.url }}
+          IMAGES_SHA:     ${{ steps.publish.outputs.sha }}
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const prNumber = context.payload.pull_request.number;
+            const runUrl   = `https://github.com/${owner}/${repo}/actions/runs/${context.runId}`;
+
+            const changed = (process.env.CHANGED || '').split(',').map(s => s.trim()).filter(Boolean);
+            const count   = parseInt(process.env.COUNT  || '0', 10);
+            const label   = process.env.BASELINE_LABEL  || 'unknown';
+            const bUrl    = process.env.BASELINE_URL     || '';
+            const sha     = process.env.IMAGES_SHA       || '';
+
+            // Raw content URL base for embedded images (GitHub proxies these for
+            // authenticated viewers, so they render inline even in private repos)
+            const imgBase = sha
+              ? `https://raw.githubusercontent.com/${owner}/${repo}/${sha}/pr-${prNumber}`
+              : null;
+
+            // Unique marker so we can find and delete this comment on re-runs
+            const MARKER = '<!-- vr-bot-comment -->';
+
+            // Build the comment body
+            let body;
+
+            if (count === 0) {
+              body = [
+                MARKER,
+                '## Visual Regression',
+                '',
+                `✅ **No visual changes detected** — all pages match [\`${label}\`](${bUrl}) across all pages, viewports, and themes.`,
+                '',
+                `_[View run](${runUrl})_`,
+              ].join('\n');
+            } else {
+              // One collapsible section per changed page/viewport/theme
+              const sections = changed.map(snap => {
+                // snap format: "homepage-desktop-light", "researchers-and-students-mobile-dark"
+                // theme is always the last segment, viewport the second-to-last
+                const parts    = snap.split('-');
+                const theme    = parts[parts.length - 1];
+                const viewport = parts[parts.length - 2];
+                const page     = parts.slice(0, -2).join('-');
+
+                const mkImg = (suffix, w) =>
+                  imgBase
+                    ? `<img src="${imgBase}/${snap}-${suffix}.png" width="${w}" />`
+                    : `_(not available)_`;
+
+                return [
+                  `<details>`,
+                  `<summary>📄 <b>${page}</b> &nbsp;·&nbsp; ${viewport} &nbsp;·&nbsp; ${theme}</summary>`,
+                  ``,
+                  `| Before (\`${label}\`) | After (this PR) | Diff |`,
+                  `|:---:|:---:|:---:|`,
+                  `| ${mkImg('before', 300)} | ${mkImg('after', 300)} | ${mkImg('diff', 300)} |`,
+                  ``,
+                  `</details>`,
+                ].join('\n');
+              });
+
+              body = [
+                MARKER,
+                `## Visual Regression — ${count} page${count !== 1 ? 's' : ''} changed`,
+                '',
+                `Baseline: [\`${label}\`](${bUrl})`,
+                '',
+                ...sections,
+                '',
+                '> **To approve:** these changes will go live once merged and deployed.',
+                '> **To reject:** request changes on this PR.',
+                '',
+                `_[View full run](${runUrl})_`,
+              ].join('\n');
+            }
+
+            // Delete ALL previous visual regression comments so there is always
+            // exactly one current comment (no stale duplicates).
+            // Match both the current marker and the legacy heading used before
+            // this marker was introduced, to handle the one-time migration.
+            const { data: allComments } = await github.rest.issues.listComments({
+              owner, repo, issue_number: prNumber,
+            });
+            for (const c of allComments) {
+              const isBot = c.user?.login === 'github-actions[bot]';
+              const hasMarker = c.body?.includes(MARKER);
+              const isLegacy  = c.body?.startsWith('## Visual Regression');
+              if (isBot && (hasMarker || isLegacy)) {
+                await github.rest.issues.deleteComment({ owner, repo, comment_id: c.id });
+              }
+            }
+
+            // Create the fresh comment
+            await github.rest.issues.createComment({
+              owner, repo, issue_number: prNumber, body,
+            });

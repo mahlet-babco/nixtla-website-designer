@@ -1,0 +1,10 @@
+{
+  "name": "Bun + Node 20",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {},
+    "ghcr.io/devcontainers/features/git:1": {}
+  },
+  "postCreateCommand": "curl -fsSL https://bun.sh/install | bash",
+  "remoteUser": "node"
+}

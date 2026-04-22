@@ -1,0 +1,118 @@
+/* ================================================================
+   FOUNDATION — Base Layer
+   Root document setup: scrolling, antialiasing, body padding,
+   base color application, page-content min-height, cursor rules,
+   and layout variant overrides (no-navbar routes, banner dismiss).
+   ================================================================ */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--header-offset);
+  -webkit-font-smoothing: antialiased;
+  font-size: 16px;
+}
+
+body {
+  /* Top padding compensates for the sticky navbar + announcement bar */
+  padding: var(--header-offset) 0 0 0;
+  transition: padding 0.3s ease-in-out;
+  overflow-x: hidden;
+  font-weight: 400;
+  font-family: "NeueMontreal";
+  font-size: 16px;
+  line-height: 130%;
+  letter-spacing: 0.16px;
+  color: var(--ink) !important;
+}
+
+@layer base {
+  /* Apply border token to all elements */
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-canvas text-ink;
+  }
+}
+
+/* #page-content — min-height keeps the footer pushed to the bottom */
+#main-content {
+  min-height: calc(100vh - var(--header-offset) - 480px);
+}
+
+/* When the announcement banner is dismissed, body top padding steps down */
+body[data-banner="hidden"] {
+  padding-top: 48px !important;
+}
+
+/* Routes without marketing navbar (dashboard, admin, docs) get no header offset */
+body:has([data-layout="no-navbar"]) {
+  padding-top: 0 !important;
+}
+body:has([data-layout="no-navbar"]) #main-content {
+  min-height: 100vh;
+}
+
+/* Disable sidebar transition animations in no-navbar routes */
+[data-layout="no-navbar"] [data-slot="sidebar-inset"] main,
+[data-layout="no-navbar"] [data-slot="sidebar-inset"] > main {
+  animation: none !important;
+  transition: none !important;
+}
+
+/* Remove focus-visible rings in dashboard/admin — custom focus handling there */
+[data-layout="no-navbar"] *:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+  --tw-ring-shadow: 0 0 #0000 !important;
+  --tw-ring-offset-shadow: 0 0 #0000 !important;
+}
+
+/* Dashboard/admin inputs use background with primary border on focus */
+[data-layout="no-navbar"] [data-slot="input"] {
+  background-color: var(--canvas) !important;
+  border: 1px solid var(--border) !important;
+  outline: none !important;
+  box-shadow: none !important;
+  --tw-ring-shadow: 0 0 #0000 !important;
+}
+[data-layout="no-navbar"] [data-slot="input"]:focus,
+[data-layout="no-navbar"] [data-slot="input"]:focus-visible {
+  background-color: var(--canvas) !important;
+  border-color: var(--border) !important;
+  box-shadow: none !important;
+  outline: none !important;
+  --tw-ring-shadow: 0 0 #0000 !important;
+}
+
+/* All interactive elements show pointer cursor */
+button,
+[role="button"],
+[data-slot="button"],
+a[href] {
+  cursor: pointer;
+}
+
+/* Suppress focus ring when .outline-none is intentionally applied */
+.outline-none:focus {
+  outline: none !important;
+  outline-color: transparent !important;
+}
+
+/* .img-auto — forces height: auto on images (useful when Next.js Image fill breaks ratio) */
+.img-auto {
+  height: auto;
+}
+
+/* Lucide icons only — scoped via the .lucide class that lucide-react injects on every icon SVG.
+   Keeps logos, chart SVGs, and other inline SVGs untouched. */
+svg.lucide {
+  stroke-width: var(--stroke-width) !important;
+}
+
+/* --- lg (1024px+) — Banner-dismissed body uses a taller top offset --- */
+@media (min-width: 1024px) {
+  body[data-banner="hidden"] {
+    padding-top: 64px !important;
+  }
+}

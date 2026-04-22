@@ -1,0 +1,154 @@
+/* Case Study (shared) — src/modules/case-study/ */
+
+.case-study__body {
+  @apply text-sm;
+}
+
+.case-study__label {
+  @apply text-md font-medium font-dot-gothic;
+}
+
+.case-study__title {
+  @apply text-md font-medium;
+}
+
+.case-study__table-spacing {
+  @apply pt-3;
+}
+
+.case-study__table-spacing--lg {
+  @apply pt-3 lg:pt-8;
+}
+
+.case-study__layout {
+  @apply grid grid-cols-1 lg:grid-cols-[auto_1fr] gap-x-40 gap-y-16 relative;
+}
+
+.case-study__sidebar {
+  @apply h-fit lg:sticky lg:mx-0 lg:w-80;
+}
+
+.case-study__sidebar-grid {
+  @apply gap-10 md:gap-16 lg:gap-9 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1;
+}
+
+.case-study__main {
+  @apply flex min-w-0;
+}
+
+.case-study__main-inner {
+  @apply flex flex-col gap-10 md:gap-16 w-full xl:pr-30 min-w-0;
+}
+
+.case-study__prose {
+  @apply flex flex-col gap-8 scroll-mt-5;
+}
+
+.case-study__testimonial {
+  @apply flex items-center justify-center;
+}
+
+.case-study__testimonial-spacer {
+  @apply h-20;
+}
+
+/* Case Study Customer — src/modules/case-study/case-study-customer.tsx */
+
+.case-study-customer__hero-grid {
+  @apply gap-10 lg:gap-4 grid grid-cols-1 lg:grid-cols-2;
+}
+
+.case-study-customer__hero-text {
+  @apply flex flex-col items-start justify-center;
+}
+
+.case-study-customer__hero-badges {
+  @apply flex flex-wrap gap-2 pt-7;
+}
+
+.case-study-customer__hero-image {
+  @apply flex h-90 items-center justify-center bg-surface;
+  background-size: cover;
+}
+
+.case-study-customer__hero-logo {
+  @apply absolute object-contain h-auto brightness-0 invert;
+}
+
+.case-study-customer__sidebar {
+  @apply h-fit lg:sticky lg:mx-0 lg:w-80 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 gap-6 md:items-start;
+}
+
+.case-study-customer__sidebar-image {
+  @apply object-contain w-full h-full;
+}
+
+.case-study-customer__sidebar-stat {
+  @apply py-6 border-b border-border;
+}
+
+.case-study-customer__sidebar-stat-value {
+  @apply font-dot-gothic;
+}
+
+.case-study-customer__sidebar-stat-label {
+  @apply text-md font-medium font-sans lowercase;
+}
+
+.case-study-customer__intro {
+  @apply w-full flex flex-col gap-8;
+}
+
+.case-study-customer__challenge {
+  @apply flex flex-col gap-10 md:gap-16 scroll-mt-5;
+}
+
+.case-study-customer__challenge-block {
+  @apply flex flex-col gap-6;
+}
+
+.case-study-customer__challenge-list {
+  @apply border-b border-border pb-10 lg:pb-12;
+}
+
+.case-study-customer__solution-list {
+  @apply lg:border-b border-border pb-10 lg:pb-12;
+}
+
+/* Case Study Industry — src/modules/case-study/case-study-industry.tsx */
+
+.case-study-industry__hero-media {
+  @apply flex flex-col py-10 lg:py-16;
+}
+
+.case-study-industry__hero-image {
+  @apply max-h-[420px] w-full object-cover;
+}
+
+.case-study-industry__sidebar-field-value {
+  @apply text-sm pt-2;
+}
+
+.case-study-industry__intro {
+  @apply w-full flex flex-col;
+}
+
+.case-study-industry__intro-block {
+  @apply flex flex-col gap-4 py-10 md:py-16 border-b border-border;
+}
+
+.case-study-industry__bullet-item {
+  @apply grid grid-cols-[auto_1fr] gap-x-6 py-10 md:py-16 first:pt-8 border-b border-border;
+}
+
+.case-study-industry__bullet-content {
+  @apply flex flex-col gap-5;
+}
+
+.case-study-industry__section-image {
+  @apply max-h-[524px] w-full object-cover lg:w-auto pt-8;
+}
+
+.case-study-industry__outcomes-list {
+  @apply flex flex-col gap-8;
+}

@@ -1,0 +1,21 @@
+/* Form HubSpot — src/modules/forms/form-hubspot.tsx */
+
+.form-hubspot__social-proof {
+  @apply flex flex-wrap gap-4 pt-10 lg:pt-12;
+}
+
+.form-hubspot__newsletter {
+  @apply relative h-full items-center justify-center overflow-hidden;
+}
+
+.form-hubspot__newsletter-form {
+  @apply max-w-md mx-auto pt-12 relative w-full z-20;
+}
+
+.form-hubspot__stacked-form {
+  @apply w-full pt-8 flex flex-col gap-6;
+}
+
+.form-hubspot__split {
+  @apply h-full items-start justify-center overflow-hidden grid grid-cols-1 gap-10 lg:gap-16 lg:grid-cols-2;
+}

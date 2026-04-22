@@ -1,0 +1,24 @@
+/* ================================================================
+   Stats List
+   src/shared/components/stats-list/stats-list.tsx
+   ================================================================ */
+
+.stats__item {
+  @apply inner-padding py-10 flex flex-col gap-6;
+}
+
+.stats__result {
+  @apply text-lg font-dot-gothic;
+}
+
+.stats__caption {
+  @apply text-md lowercase font-sans ml-2;
+}
+
+.stats__title {
+  @apply text-md font-medium ml-1;
+}
+
+.stats__description {
+  @apply text-sm ml-1;
+}

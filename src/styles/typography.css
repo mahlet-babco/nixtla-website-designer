@@ -1,0 +1,208 @@
+/* ================================================================
+   TYPOGRAPHY
+   Heading scale: NeueMontreal, weight 400, mobile-first.
+   Body copy: NeueMontreal 16px / 130% / 0.16px tracking.
+   Labels & buttons: Supply (monospace), uppercase.
+   Base values are xs/mobile. All responsive overrides at the bottom.
+   ================================================================ */
+
+/* All headings: NeueMontreal at regular weight */
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: "NeueMontreal";
+  font-weight: 400;
+}
+
+/* h1 — hero and page title */
+h1,
+.text-h1 {
+  font-size: 2.625rem;
+  line-height: 114%;
+}
+
+/* h2 — section title */
+h2,
+.text-h2 {
+  font-size: 2.125rem; /* 34px */
+  line-height: 122%;
+  letter-spacing: -0.34px;
+}
+
+/* h3 — subsection title; also maps to .article-content h2 in blog posts */
+h3,
+.text-h3,
+.article-content h2 {
+  font-size: 1.875rem; /* 30px */
+  line-height: 124%;
+}
+
+/* h4 — card/feature title; also maps to .article-content h3 in blog posts */
+h4,
+.text-h4,
+.article-content h3 {
+  font-size: 1.75rem; /* 28px */
+  line-height: 124%;
+}
+
+/* h5 — small heading, used for stats or tight layout spaces */
+h5,
+.text-h5 {
+  font-size: 1.25rem;
+  line-height: 79%;
+}
+
+/* eyebrow — larger uppercase label above a heading (1rem / Supply)
+   Use for prominent section-level labels.
+   @utility for @apply, plain class for direct className usage. */
+@utility eyebrow {
+  font-size: 1rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  font-family: "Supply";
+  font-stretch: expanded;
+  line-height: 110%;
+  letter-spacing: -1.12px;
+}
+.eyebrow {
+  font-size: 1rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  font-family: "Supply";
+  font-stretch: expanded;
+  line-height: 110%;
+  letter-spacing: -1.12px;
+}
+
+/* eyebrow-sm — standard small label above headings (0.84rem / Supply)
+   Most commonly used eyebrow variant across the site.
+   @utility for @apply, plain class for direct className usage. */
+@utility eyebrow-sm {
+  font-size: 0.84375rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  font-family: "Supply";
+  font-stretch: expanded;
+  line-height: 92%;
+  letter-spacing: -1.08px;
+}
+.eyebrow-sm {
+  font-size: 0.84375rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  font-family: "Supply";
+  font-stretch: expanded;
+  line-height: 92%;
+  letter-spacing: -1.08px;
+}
+
+/* caption — small dimmed text below images, cards, or media.
+   @utility for @apply, plain class for direct className usage. */
+@utility caption {
+  font-size: 14px;
+  line-height: 140%;
+  color: var(--ink-muted);
+}
+.caption {
+  font-size: 14px;
+  line-height: 140%;
+  color: var(--ink-muted);
+}
+
+a:hover .caption {
+  color: var(--ink);
+}
+
+/* ================================================================
+   TYPOGRAPHY — Responsive Overrides
+   ================================================================ */
+
+/* --- sm (640px+)
+   h1 takes an intermediate step up.
+   h5 grows slightly from 1.25rem to 1.5rem. --- */
+@media (min-width: 640px) {
+  h1,
+  .text-h1 {
+    font-size: 3rem;
+    line-height: 112%;
+  }
+  h5,
+  .text-h5 {
+    font-size: 1.5rem;
+    line-height: 85%;
+  }
+}
+
+/* --- md (768px+)
+   Most heading levels scale up significantly for tablet. --- */
+@media (min-width: 768px) {
+  h1,
+  .text-h1 {
+    font-size: 4rem;
+    line-height: 107%;
+    letter-spacing: -0.7px;
+  }
+  h2,
+  .text-h2 {
+    font-size: 2.75rem; /* 44px */
+    line-height: 116%;
+    letter-spacing: -0.44px;
+  }
+  h3,
+  .text-h3,
+  .article-content h2 {
+    font-size: 2.125rem; /* 34px */
+    line-height: 122%;
+    letter-spacing: -0.1px;
+  }
+  h4,
+  .text-h4,
+  .article-content h3 {
+    font-size: 2rem; /* 32px */
+    line-height: 122%;
+    letter-spacing: -0.1px;
+  }
+}
+
+/* --- lg (1024px+)
+   Full desktop heading sizes for h1, h2, h3. --- */
+@media (min-width: 1024px) {
+  h1,
+  .text-h1 {
+    font-size: 5rem;
+    line-height: 102%;
+    letter-spacing: -1.4px;
+  }
+  h2,
+  .text-h2 {
+    font-size: 3.125rem; /* 50px */
+    line-height: 112%;
+    letter-spacing: -0.5px;
+  }
+  h3,
+  .text-h3,
+  .article-content h2 {
+    font-size: 2.375rem; /* 38px */
+    line-height: 118%;
+    letter-spacing: -0.38px;
+  }
+}
+
+/* --- xl (1280px+)
+   Large display scale for h1 hero.
+   h5 reaches its maximum size. --- */
+@media (min-width: 1280px) {
+  h1,
+  .text-h1 {
+    font-size: 6.875rem;
+    line-height: 92%;
+    letter-spacing: -2.2px;
+  }
+  h5,
+  .text-h5 {
+    font-size: 1.75rem;
+    line-height: 91%;
+  }
+}

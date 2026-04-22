@@ -1,0 +1,219 @@
+{
+    "description": "Some notable organizations using Nixtla packages in their open source repositories",
+    "microsoft": {
+      "github_link": "https://github.com/microsoft",
+      "total_stars": 18253,
+      "repositories": [
+        {
+          "repository_name": "LightGBM",
+          "repository_url": "https://github.com/microsoft/LightGBM",
+          "stars": 17837,
+          "language": "C++"
+        },
+        {
+          "repository_name": "model-mondays",
+          "repository_url": "https://github.com/microsoft/model-mondays",
+          "stars": 206,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "repository_name": "ProbTS",
+          "repository_url": "https://github.com/microsoft/ProbTS",
+          "stars": 190,
+          "language": "Python"
+        },
+        {
+          "repository_name": "datadrivenmodel",
+          "repository_url": "https://github.com/microsoft/datadrivenmodel",
+          "stars": 20,
+          "language": "Jupyter Notebook"
+        }
+      ]
+    },
+    "autogluon": {
+      "github_link": "https://github.com/autogluon",
+      "total_stars": 9715,
+      "repositories": [
+        {
+          "repository_name": "autogluon",
+          "repository_url": "https://github.com/autogluon/autogluon",
+          "stars": 9588,
+          "language": "Python"
+        },
+        {
+          "repository_name": "fev",
+          "repository_url": "https://github.com/autogluon/fev",
+          "stars": 127,
+          "language": "Python"
+        }
+      ]
+    },
+    "pycaret": {
+      "github_link": "https://github.com/pycaret",
+      "total_stars": 9601,
+      "repositories": [
+        {
+          "repository_name": "pycaret",
+          "repository_url": "https://github.com/pycaret/pycaret",
+          "stars": 9601,
+          "language": "Jupyter Notebook"
+        }
+      ]
+    },
+    "sktime": {
+      "github_link": "https://github.com/sktime",
+      "total_stars": 9365,
+      "repositories": [
+        {
+          "repository_name": "sktime",
+          "repository_url": "https://github.com/sktime/sktime",
+          "stars": 9345,
+          "language": "Python"
+        },
+        {
+          "repository_name": "sktime-tutorial-europython-2023",
+          "repository_url": "https://github.com/sktime/sktime-tutorial-europython-2023",
+          "stars": 14,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "repository_name": "sktime-tutorial-ODSC-Europe-2023",
+          "repository_url": "https://github.com/sktime/sktime-tutorial-ODSC-Europe-2023",
+          "stars": 6,
+          "language": "Jupyter Notebook"
+        }
+      ]
+    },
+    "unit8co": {
+      "github_link": "https://github.com/unit8co",
+      "total_stars": 9020,
+      "repositories": [
+        {
+          "repository_name": "darts",
+          "repository_url": "https://github.com/unit8co/darts",
+          "stars": 9020,
+          "language": "Python"
+        }
+      ]
+    },
+    "awslabs": {
+      "github_link": "https://github.com/awslabs",
+      "total_stars": 5058,
+      "repositories": [
+        {
+          "repository_name": "gluonts",
+          "repository_url": "https://github.com/awslabs/gluonts",
+          "stars": 5058,
+          "language": "Python"
+        }
+      ]
+    },
+    "salesforce": {
+      "github_link": "https://github.com/salesforce",
+      "total_stars": 4447,
+      "repositories": [
+        {
+          "repository_name": "Merlion",
+          "repository_url": "https://github.com/salesforce/Merlion",
+          "stars": 4447,
+          "language": "Python"
+        }
+      ]
+    },
+    "apache": {
+      "github_link": "https://github.com/apache",
+      "total_stars": 2311,
+      "repositories": [
+        {
+          "repository_name": "hamilton",
+          "repository_url": "https://github.com/apache/hamilton",
+          "stars": 2311,
+          "language": "Jupyter Notebook"
+        }
+      ]
+    },
+    "mindsdb": {
+      "github_link": "https://github.com/mindsdb",
+      "total_stars": 492,
+      "repositories": [
+        {
+          "repository_name": "lightwood",
+          "repository_url": "https://github.com/mindsdb/lightwood",
+          "stars": 492,
+          "language": "Python"
+        },
+        {
+          "repository_name": "mindsdb",
+          "repository_url": "https://github.com/mindsdb/mindsdb",
+          "stars": 0,
+          "language": "Unknown"
+        }
+      ]
+    },
+    "h2oai": {
+      "github_link": "https://github.com/h2oai",
+      "total_stars": 254,
+      "repositories": [
+        {
+          "repository_name": "driverlessai-recipes",
+          "repository_url": "https://github.com/h2oai/driverlessai-recipes",
+          "stars": 254,
+          "language": "Python"
+        }
+      ]
+    },
+    "oracle": {
+      "github_link": "https://github.com/oracle",
+      "total_stars": 119,
+      "repositories": [
+        {
+          "repository_name": "accelerated-data-science",
+          "repository_url": "https://github.com/oracle/accelerated-data-science",
+          "stars": 119,
+          "language": "Python"
+        }
+      ]
+    },
+    "databricks-industry-solutions": {
+      "github_link": "https://github.com/databricks-industry-solutions",
+      "total_stars": 94,
+      "repositories": [
+        {
+          "repository_name": "many-model-forecasting",
+          "repository_url": "https://github.com/databricks-industry-solutions/many-model-forecasting",
+          "stars": 75,
+          "language": "Python"
+        },
+        {
+          "repository_name": "transformer_forecasting",
+          "repository_url": "https://github.com/databricks-industry-solutions/transformer_forecasting",
+          "stars": 13,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "repository_name": "intermittent-forecasting",
+          "repository_url": "https://github.com/databricks-industry-solutions/intermittent-forecasting",
+          "stars": 6,
+          "language": "Python"
+        }
+      ]
+    },
+    "autonlab": {
+      "github_link": "https://github.com/autonlab",
+      "total_stars": 6,
+      "repositories": [
+        {
+          "repository_name": "autonforecasting",
+          "repository_url": "https://github.com/autonlab/autonforecasting",
+          "stars": 4,
+          "language": "Python"
+        },
+        {
+          "repository_name": "autonbox",
+          "repository_url": "https://github.com/autonlab/autonbox",
+          "stars": 2,
+          "language": "Python"
+        }
+      ]
+    }
+  }

@@ -1,0 +1,187 @@
+name: Lighthouse CI
+
+on:
+  deployment_status:
+
+# This workflow runs Lighthouse audits on successful Vercel preview deployments.
+# Uses VERCEL_AUTOMATION_BYPASS_SECRET to reach previews behind Vercel Authentication.
+# Also runs against production (nixtla.io) with strict 0.9+ thresholds.
+
+jobs:
+  lighthouse:
+    name: Lighthouse Audit
+    runs-on: ubuntu-latest
+    if: github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Preview'
+    permissions:
+      contents: read
+      pull-requests: write
+      deployments: read
+
+    steps:
+      - uses: actions/checkout@v4
+
+      # ── Step 1: Preview audit (relaxed thresholds — bypass header, noindex) ──
+      - name: Run Lighthouse CI (Preview)
+        uses: treosh/lighthouse-ci-action@v12
+        id: lighthouse-preview
+        env:
+          VERCEL_AUTOMATION_BYPASS_SECRET: ${{ secrets.VERCEL_AUTOMATION_BYPASS_SECRET }}
+        with:
+          urls: |
+            ${{ github.event.deployment_status.target_url }}/
+            ${{ github.event.deployment_status.target_url }}/blog
+          configPath: .lighthouserc.js
+          uploadArtifacts: true
+
+      # ── Step 2: Production audit (strict 0.9+ thresholds — no bypass header) ──
+      # continue-on-error: true so production failures don't fail the job;
+      # the "Report Production Lighthouse outcome" step handles non-blocking reporting.
+      - name: Run Lighthouse CI (Production)
+        uses: treosh/lighthouse-ci-action@v12
+        id: lighthouse-production
+        continue-on-error: true
+        with:
+          urls: |
+            https://nixtla.io/
+            https://nixtla.io/blog
+          configPath: .lighthouserc.production.js
+          uploadArtifacts: true
+
+      # ── Step 3: Combined PR comment ──────────────────────────────────────────
+      - name: Post Lighthouse results as PR comment
+        uses: actions/github-script@v7
+        if: always() && (steps.lighthouse-preview.outputs.manifest != '' || steps.lighthouse-production.outputs.manifest != '')
+        env:
+          PREVIEW_MANIFEST: ${{ steps.lighthouse-preview.outputs.manifest }}
+          PRODUCTION_MANIFEST: ${{ steps.lighthouse-production.outputs.manifest }}
+          DEPLOYMENT_TARGET_URL: ${{ github.event.deployment_status.target_url }}
+        with:
+          script: |
+            // Find the PR associated with this deployment
+            const { data: prs } = await github.rest.pulls.list({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              head: `${context.repo.owner}:${context.payload.deployment.ref}`,
+            });
+            if (prs.length === 0) return;
+            const prNumber = prs[0].number;
+
+            const baseUrl = process.env.DEPLOYMENT_TARGET_URL || '';
+
+            function parseManifest(raw) {
+              if (!raw || !raw.trim()) return null;
+              try { return JSON.parse(raw); } catch (e) { return null; }
+            }
+
+            function buildRows(parsed, urlReplace, thresholds) {
+              if (!parsed) return ['| _No data available_ | — | — | — | — |'];
+              return parsed.map(r => {
+                const cats = r.summary;
+                const url = r.url.replace(urlReplace, '') || '/';
+                const perf = Math.round((cats.performance ?? 0) * 100);
+                const a11y = Math.round((cats.accessibility ?? 0) * 100);
+                const bp   = Math.round((cats['best-practices'] ?? 0) * 100);
+                const seo  = Math.round((cats.seo ?? 0) * 100);
+                const icon = (v, t) => v >= t ? '✅' : '❌';
+                return `| \`${url}\` | ${icon(perf, thresholds.perf)} ${perf} | ${icon(a11y, thresholds.a11y)} ${a11y} | ${icon(bp, thresholds.bp)} ${bp} | ${icon(seo, thresholds.seo)} ${seo} |`;
+              });
+            }
+
+            const previewParsed    = parseManifest(process.env.PREVIEW_MANIFEST);
+            const productionParsed = parseManifest(process.env.PRODUCTION_MANIFEST);
+
+            const previewRows = buildRows(previewParsed, baseUrl, {
+              perf: 30, a11y: 92, bp: 73, seo: 65,
+            });
+            const productionRows = buildRows(productionParsed, 'https://nixtla.io', {
+              perf: 90, a11y: 90, bp: 90, seo: 90,
+            });
+
+            const tableHeader = [
+              '| URL | Performance | Accessibility | Best Practices | SEO |',
+              '|-----|-------------|---------------|----------------|-----|',
+            ];
+
+            const body = [
+              '## 🔦 Lighthouse CI Results',
+              '',
+              '### Preview (relaxed thresholds — bypass header + Vercel noindex)',
+              '',
+              ...tableHeader,
+              ...previewRows,
+              '',
+              `_Thresholds: Performance ≥ 30 · Accessibility ≥ 92 · Best Practices ≥ 73 · SEO ≥ 65_`,
+              `_Preview URL: ${baseUrl || 'unknown'}_`,
+              '',
+              '### Production (strict 0.9+ thresholds)',
+              '',
+              ...tableHeader,
+              ...productionRows,
+              '',
+              `_Thresholds: All categories ≥ 90_`,
+              `_Production URL: https://nixtla.io_`,
+            ].join('\n');
+
+            const { data: comments } = await github.rest.issues.listComments({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: prNumber,
+            });
+
+            const existing = comments.find(c =>
+              c.user?.login === 'github-actions[bot]' &&
+              c.body?.startsWith('## 🔦 Lighthouse CI Results')
+            );
+
+            if (existing) {
+              await github.rest.issues.updateComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                comment_id: existing.id,
+                body,
+              });
+            } else {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: prNumber,
+                body,
+              });
+            }
+
+      # Fail explicitly when Preview Lighthouse assertions fail.
+      # Production failures are reported but do not block the PR
+      # (production reflects the merged state, not this PR's changes alone).
+      - name: Enforce Preview Lighthouse assertions
+        if: always()
+        env:
+          LH_OUTCOME: ${{ steps.lighthouse-preview.outcome }}
+          LH_MANIFEST: ${{ steps.lighthouse-preview.outputs.manifest }}
+        run: |
+          if [ "$LH_OUTCOME" = "success" ]; then
+            echo "Preview Lighthouse assertions passed."
+            exit 0
+          fi
+
+          if [ -z "$LH_MANIFEST" ]; then
+            echo "::error::Lighthouse could not reach the preview deployment. Ensure VERCEL_AUTOMATION_BYPASS_SECRET is set in repository secrets."
+            exit 1
+          fi
+
+          echo "::error::Preview Lighthouse CI assertions failed. Check the PR comment for details."
+          exit 1
+
+      - name: Report Production Lighthouse outcome
+        if: always()
+        env:
+          LH_OUTCOME: ${{ steps.lighthouse-production.outcome }}
+          LH_MANIFEST: ${{ steps.lighthouse-production.outputs.manifest }}
+        run: |
+          if [ "$LH_OUTCOME" = "success" ]; then
+            echo "Production Lighthouse assertions passed (≥ 0.9 on all categories)."
+          elif [ -z "$LH_MANIFEST" ]; then
+            echo "::warning::Production Lighthouse could not reach nixtla.io. Check network connectivity."
+          else
+            echo "::warning::Production Lighthouse assertions did not pass. Review the PR comment for scores."
+          fi

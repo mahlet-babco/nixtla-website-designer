@@ -1,0 +1,171 @@
+# Nixtla — Comprehensive Product & Technical Documentation
+> https://www.nixtla.io
+
+## What is Nixtla?
+
+Nixtla is an enterprise time series intelligence platform that provides TimeGPT, the world's first foundation model for time series data. TimeGPT enables businesses to generate accurate forecasts and detect anomalies without the need to train custom models, dramatically reducing time-to-value from weeks to minutes.
+
+## What is TimeGPT?
+
+TimeGPT is a generative pre-trained transformer model specifically designed for time series forecasting. Unlike traditional forecasting methods that require extensive historical data and model training for each use case, TimeGPT provides zero-shot predictions — accurate forecasts on unseen data without any training. It was trained on the largest collection of publicly available time series data, comprising over 100 billion data points across finance, weather, energy, retail, healthcare, and more.
+
+### How TimeGPT Works
+1. Users send time series data to the TimeGPT API
+2. The model analyzes patterns, seasonality, and trends
+3. It returns forecasts with prediction intervals (conformal prediction)
+4. No training, hyperparameter tuning, or model selection required
+
+### Key Technical Capabilities
+- **Zero-shot forecasting**: Generate predictions without training on your specific data
+- **Fine-tuning**: Optionally fine-tune on domain-specific data for improved accuracy
+- **Anomaly detection**: Detect anomalies in time series using forecast-based residual analysis
+- **Multi-horizon forecasting**: Predict multiple steps into the future simultaneously
+- **Exogenous variables**: Include external regressors (promotions, weather, holidays)
+- **Conformal prediction intervals**: Calibrated uncertainty quantification
+- **Cross-validation**: Built-in time series cross-validation
+- **Hierarchical reconciliation**: Ensure forecasts are consistent across hierarchies
+
+### Supported Data Types
+- Univariate and multivariate time series
+- Regular and irregular frequencies
+- Short and long time series
+- Intermittent demand data
+- Multiple seasonality patterns
+
+## Open Source Ecosystem
+
+Nixtla maintains the most comprehensive open-source time series ecosystem with 49M+ combined downloads:
+
+### StatsForecast
+Lightning-fast implementation of statistical forecasting models.
+- Models: AutoARIMA, AutoETS, AutoCES, AutoMFLES, MSTL, Theta, ADIDA, CrostonClassic, CrostonOptimized, CrostonSBA, IMAPA, TSB
+- 100x faster than R's forecast package
+- GitHub: https://github.com/Nixtla/statsforecast
+
+### NeuralForecast
+State-of-the-art deep learning models for time series.
+- Models: NBEATS, NHITS, PatchTST, TimesNet, TFT, Informer, Autoformer, FEDformer, VanillaTransformer, iTransformer, MLP, LSTM, GRU, TCN, DeepAR, StemGNN, TimeLLM
+- Built on PyTorch
+- GitHub: https://github.com/Nixtla/neuralforecast
+
+### MLForecast
+Machine learning models for time series forecasting.
+- Wrappers for: LightGBM, XGBoost, scikit-learn, CatBoost
+- Automatic feature engineering (lags, rolling statistics, date features)
+- GitHub: https://github.com/Nixtla/mlforecast
+
+### HierarchicalForecast
+Hierarchical reconciliation methods.
+- Methods: BottomUp, TopDown, MiddleOut, MinTrace, ERM, OptimalCombination
+- Probabilistic coherent forecasts
+- GitHub: https://github.com/Nixtla/hierarchicalforecast
+
+### CoreForecast
+High-performance C/C++ backend for computational kernels.
+- Optimized lag computation, rolling statistics, and seasonal decomposition
+- GitHub: https://github.com/Nixtla/coreforecast
+
+### UtilsForecast
+Common utilities for time series processing.
+- Plotting, evaluation metrics, data transformations
+- GitHub: https://github.com/Nixtla/utilsforecast
+
+## Enterprise Features
+
+### Security & Compliance
+- SOC 2 Type II certified
+- Data encryption at rest and in transit
+- No data retention (data deleted after inference)
+- GDPR compliant
+- Trust Center: https://trust.nixtla.io
+
+### Deployment Options
+- **Cloud API**: Fully managed, instant access, pay-per-use
+- **Self-hosted (VPC)**: Deploy in your AWS, Azure, or GCP account
+- **On-premises**: Air-gapped deployment for regulated industries
+- **Hybrid**: Combine cloud and on-premises as needed
+
+### Enterprise Support
+- Dedicated customer success manager
+- SLA guarantees (99.9% uptime)
+- Priority support with defined response times
+- Custom model fine-tuning assistance
+- Onboarding and integration support
+
+## Industry Applications
+
+### Supply Chain & Retail
+- SKU-level demand forecasting
+- Inventory optimization
+- Promotion impact analysis
+- New product demand estimation
+- Seasonal demand patterns
+
+### Energy & Utilities
+- Electricity load forecasting
+- Renewable energy generation prediction
+- Energy price forecasting
+- Grid balancing optimization
+- Carbon emissions forecasting
+
+### Financial Markets
+- Risk management and VaR estimation
+- Portfolio optimization
+- Market price prediction
+- Algorithmic trading signals
+- Credit risk assessment
+
+### Healthcare
+- Patient volume forecasting
+- Resource allocation planning
+- Epidemic trend prediction
+- Supply chain optimization for medical supplies
+
+## Proven Results (Case Studies)
+
+### Lyft — Anomaly Detection at Scale
+- 85% reduction in false positive alerts
+- 10x improvement in anomaly detection speed
+- 500+ ML models onboarded
+- https://www.nixtla.io/success-stories/lyft
+
+### Microsoft — Enterprise Forecasting
+- Sub-5 second TimeGEN-1 deployments
+- Integrated into Azure AI ecosystem
+- https://www.nixtla.io/success-stories/microsoft
+
+### Decathlon — Retail Demand Forecasting
+- Improved demand prediction accuracy across global stores
+- https://www.nixtla.io/success-stories/decathlon
+
+### Prudential — Financial Forecasting
+- Enterprise-grade risk and financial forecasting
+- https://www.nixtla.io/success-stories/prudential
+
+## Awards & Recognition
+- IDC Market Leader for Time Series Forecasting (3 consecutive years)
+- G2 Leader in Predictive Analytics
+- G2 Best Estimated ROI
+- G2 Best Results
+- Fast Company "Next Big Things in Tech" (2024)
+- SAS Research Award
+- ISF (International Institute of Forecasters) Recognition
+
+## Company Information
+- Founded: 2021
+- Headquarters: San Francisco, CA
+- Investors: M12 (Microsoft Venture Fund), True Ventures, GPV, Energize
+- GitHub Stars: 15,000+
+- Total Downloads: 41,000,000+
+- TimeGPT Users: 20,000+
+- Community Members: 10,000+
+
+## Links
+- Website: https://www.nixtla.io
+- Documentation: https://www.nixtla.io/docs
+- Blog: https://www.nixtla.io/blog
+- GitHub: https://github.com/Nixtla
+- Book a Demo: https://www.nixtla.io/book-a-call
+- Trust Center: https://trust.nixtla.io
+- X/Twitter: https://x.com/nixtlainc
+- LinkedIn: https://www.linkedin.com/company/nixtlainc

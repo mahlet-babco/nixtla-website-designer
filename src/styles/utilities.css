@@ -1,0 +1,144 @@
+/* ================================================================
+   LAYOUT & SPACING
+   <section> is the page-section wrapper with responsive horizontal
+   padding via --section-px. inner-padding re-aligns content inside
+   full-bleed containers. full-bleed stretches content edge-to-edge.
+   All responsive overrides (md, lg) are at the bottom of this file.
+   ================================================================ */
+
+/* Section wrapper: base horizontal padding + vertical rhythm */
+section {
+  @apply relative py-10 w-full border border-t border-transparent md:py-13 lg:py-16 xl:py-20;
+  padding-inline: var(--section-px);
+}
+
+/* inner-padding — use inside full-bleed elements to re-align content with page rhythm */
+@utility inner-padding {
+  padding-inline: var(--inner-px);
+}
+
+/* overlay-center — fixed full-screen overlay with centered content, used by auth gates */
+@utility overlay-center {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--canvas);
+}
+
+/* full-bleed — extends an element to the full section width, ignoring section padding */
+@utility full-bleed {
+  margin-inline: calc(-1 * var(--section-px));
+  width: calc(100% + 2 * var(--section-px));
+}
+
+/* ================================================================
+     GRIDLINES — Decorative SVG Grid System
+     The GridLines component uses CSS variables to position vertical
+     (vl-*) and horizontal (hl-*) decorative lines. These utilities
+     are composable and can be applied at any breakpoint.
+  
+     Variables consumed by the GridLines component:
+       --gl-cols   — CSS grid-template-columns for the overlay grid
+       --vl-left   — left vertical line position  (px or %)
+       --vl-right  — right vertical line position (px or %)
+       --gl-rows   — CSS grid-template-rows for the overlay grid
+       --hl-first  — top horizontal line position (%)
+       --hl-last   — bottom horizontal line position (%)
+     ================================================================ */
+
+/* vlines-responsive — snaps vLines to inner-padding; use with max-md: prefix for mobile-only behavior */
+@utility vlines-responsive {
+  --gl-cols: var(--inner-px) 1fr var(--inner-px);
+  --vl-left: var(--inner-px);
+  --vl-right: calc(100% - var(--inner-px));
+  --gl-rows: 12% 1fr 12%;
+  --hl-first: 12%;
+  --hl-last: 88%;
+}
+
+/* hl-compact — tight row bounds (12% / 88%), matches mobile vlines-responsive behavior */
+@utility hl-compact {
+  --gl-rows: 12% 1fr 12%;
+  --hl-first: 12%;
+  --hl-last: 88%;
+}
+
+/* vl-inner — snaps vLines to the current inner-padding boundary */
+@utility vl-inner {
+  --gl-cols: var(--inner-px) 1fr var(--inner-px);
+  --vl-left: var(--inner-px);
+  --vl-right: calc(100% - var(--inner-px));
+}
+
+/* vl-reset — reverts to prop-defined vLine values; use to undo a breakpoint override */
+@utility vl-reset {
+  --gl-cols: initial;
+  --vl-left: initial;
+  --vl-right: initial;
+}
+
+/* vl-18 through vl-30 — explicit percentage-based vLine positions */
+@utility vl-18 {
+  --gl-cols: 16% 1fr 16%;
+  --vl-left: 16%;
+  --vl-right: 84%;
+}
+@utility vl-20 {
+  --gl-cols: 20% 1fr 20%;
+  --vl-left: 20%;
+  --vl-right: 80%;
+}
+@utility vl-25 {
+  --gl-cols: 25% 1fr 25%;
+  --vl-left: 25%;
+  --vl-right: 75%;
+}
+@utility vl-28 {
+  --gl-cols: 28% 1fr 28%;
+  --vl-left: 28%;
+  --vl-right: 72%;
+}
+@utility vl-30 {
+  --gl-cols: 30% 1fr 30%;
+  --vl-left: 30%;
+  --vl-right: 70%;
+}
+
+/* ================================================================
+     ALERTS
+     ================================================================ */
+
+@utility alert-error {
+  border: 1px solid var(--destructive);
+  background-color: color-mix(in oklch, var(--destructive) 10%, transparent);
+  color: var(--destructive);
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+}
+
+/* ================================================================
+     LAYOUT & SPACING — Responsive Overrides
+     ================================================================ */
+
+/* --- md (768px+) — Section and inner padding step up to 20px.
+     Table of contents sidebar reverts to auto height. --- */
+@media (min-width: 768px) {
+  :root {
+    --section-px: 1.25rem; /* 20px */
+    --inner-px: 1.25rem;
+  }
+  #table-of-contents {
+    height: auto !important;
+  }
+}
+
+/* --- lg (1024px+) — Section and inner padding step up to 30px. --- */
+@media (min-width: 1024px) {
+  :root {
+    --section-px: 1.875rem; /* 30px */
+    --inner-px: 1.875rem;
+  }
+}

@@ -1,0 +1,111 @@
+name: Supply Chain Security
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "package.json"
+      - "bun.lockb"
+      - "bun.lock"
+  pull_request:
+    paths:
+      - "package.json"
+      - "bun.lockb"
+      - "bun.lock"
+  schedule:
+    # Daily at 07:00 UTC — catches newly-disclosed compromises without a code change
+    - cron: "0 7 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  # ─── Socket.dev: real-time supply chain threat detection ─────────
+  socket-scan:
+    name: Socket Supply Chain Scan
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write  # allows Socket to post PR comments
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install socket CLI
+        run: npm install -g @socket.dev/cli 2>/dev/null || npm install -g socket 2>/dev/null || echo "Socket CLI not available, skipping"
+
+      - name: Socket Security Scan
+        # Runs only when a Socket API key is configured.
+        # Add SOCKET_SECURITY_API_KEY to repo secrets for full analysis.
+        # Without a key the step exits cleanly — blocklist-check below always runs.
+        run: |
+          if [ -n "${{ secrets.SOCKET_SECURITY_API_KEY }}" ]; then
+            npx socket audit --api-key "${{ secrets.SOCKET_SECURITY_API_KEY }}"
+          else
+            echo "SOCKET_SECURITY_API_KEY not configured — skipping Socket.dev deep scan."
+            echo "Set this secret for real-time supply chain threat detection."
+          fi
+
+  # ─── Known-bad package blocklist ─────────────────────────────────
+  blocklist-check:
+    name: Compromised Package Blocklist
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check for compromised packages
+        run: |
+          echo "Scanning for known compromised packages..."
+          FAIL=0
+
+          check_package() {
+            local PKG="$1"
+            local VER="$2"
+            local REASON="$3"
+            local HIT=false
+
+            # Check text lockfile (bun v1.2+ bun.lock)
+            if [[ -f "bun.lock" ]] && grep -qF "\"${PKG}@${VER}\"" bun.lock 2>/dev/null; then
+              HIT=true
+            fi
+
+            # Check binary lockfile via strings (bun.lockb) — package names are ASCII
+            if [[ -f "bun.lockb" ]] && strings bun.lockb 2>/dev/null | grep -qF "${PKG}@${VER}"; then
+              HIT=true
+            fi
+
+            # Check direct dependency in package.json — match exact and specifier-
+            # prefixed forms (^ver, ~ver, >=ver). Escape dots and require a boundary
+            # after the version so "1.14.1" does NOT false-positive on "1.14.10".
+            ESCAPED_VER=$(printf '%s' "${VER}" | sed 's/\./\\./g')
+            if grep -qE "\"${PKG}\": \"[^\"]*${ESCAPED_VER}([^0-9.\"]|\")" package.json 2>/dev/null; then
+              HIT=true
+            fi
+
+            if $HIT; then
+              echo "::error::BLOCKED: ${PKG}@${VER} — ${REASON}"
+              FAIL=1
+            fi
+          }
+
+          # Axios supply chain attack (March 2026) — https://socket.dev/blog/axios-npm-package-compromised
+          check_package "axios"                   "0.30.4"         "Compromised: deploys RAT via postinstall hook"
+          check_package "axios"                   "1.14.1"         "Compromised: deploys RAT via postinstall hook"
+          check_package "plain-crypto-js"         "4.2.0"          "Malicious dependency injected by axios attack"
+          check_package "plain-crypto-js"         "4.2.1"          "Malicious dependency injected by axios attack"
+          check_package "@shadanai/openclaw"      "2026.3.28-2"    "Related to axios supply chain attack"
+          check_package "@shadanai/openclaw"      "2026.3.28-3"    "Related to axios supply chain attack"
+          check_package "@shadanai/openclaw"      "2026.3.31-1"    "Related to axios supply chain attack"
+          check_package "@shadanai/openclaw"      "2026.3.31-2"    "Related to axios supply chain attack"
+          check_package "@qqbrowser/openclaw-qbot" "0.0.130"       "Related to axios supply chain attack"
+
+          if [ "$FAIL" -eq 1 ]; then
+            echo ""
+            echo "One or more compromised packages were detected."
+            echo "Remove or override the affected packages before merging."
+            exit 1
+          fi
+
+          echo "No compromised packages detected."

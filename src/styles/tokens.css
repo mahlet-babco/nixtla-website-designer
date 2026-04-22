@@ -1,0 +1,254 @@
+/* ================================================================
+   DESIGN TOKENS
+   All color, spacing, and chart tokens for light and dark themes,
+   plus the Tailwind bridge that maps them to utility classes.
+   e.g.  --color-canvas → bg-canvas, text-canvas, border-canvas
+   ================================================================ */
+
+/* ── Light Mode (:root) ─────────────────────────────────────────── */
+
+:root {
+  /* --- Backgrounds & Foreground — the canvas of the site --- */
+  --canvas: #f6f4f0; /* cream — main page background */
+  --surface: #eae9e6; /* cards, secondary surfaces */
+  --alt: #222121; /* near-black — opposite of background; default text color */
+  --ink: #222121; /* near-black — primary UI color */
+  --ink-muted: #22212195; /* muted — secondary UI color */
+
+  /* --- Feedback --- */
+  --hover: var(--surface);
+  --hover-accent: var(
+    --accent
+  ); /* intentionally opaque — design requires a solid accent highlight, not a semi-transparent mix */
+  --hover-alt: #2e2b27;
+  --active-bg: var(--surface);
+  --active-text: var(--canvas);
+  --overlay: color-mix(in oklch, var(--alt) 80%, transparent);
+
+  /* --- Accent & semantic state colors --- */
+  --accent: #bfd1ff; /* light blue — highlight/accent */
+  --info: #5063d8; /* blue — info states, links, terminal */
+  --success: #2ba08a; /* teal — success states, terminal */
+  --deephaze: #a98db6; /* mauve — terminal haze color */
+  --thinking: #8a94d4; /* periwinkle — terminal thinking/deep-water */
+  --api-status-ok: #63ffa2; /* bright green — API status indicator */
+  --destructive: #ff8834; /* orange — destructive/error actions */
+  --warning: #a16207; /* amber — warning states */
+
+  /* --- Structural --- */
+  --border: var(--alt);
+  --ring: var(--alt);
+
+  /* --- Inputs --- */
+  --input-border: rgba(212, 212, 216, 0.6);
+  --input-background: #fcfcfc80;
+
+  /* --- Charts --- */
+  --grid-chart-color: #22212160;
+  --chart-1: var(--info);
+  --chart-2: var(--success);
+  --chart-3: var(--deephaze);
+  --chart-4: var(--thinking);
+  --chart-5: var(--api-status-ok);
+  --chart-6: var(--accent);
+  --chart-7: var(--info);
+  --chart-8: var(--success);
+  --chart-threshold: oklch(44% 0.268 278);
+  --chart-muted: oklch(89% 0 0);
+
+  /* --- Sidebar (used by dashboard + admin layouts) --- */
+  --sidebar: var(--canvas);
+  --sidebar-foreground: var(--ink);
+  --sidebar-border: var(--border);
+  --sidebar-accent: var(--hover);
+  --sidebar-accent-foreground: var(--ink);
+  --sidebar-ring: var(--ring);
+
+  /* --- Layout --- */
+  --radius: 0rem; /* near-zero — design system uses sharp corners */
+  --header-offset: 5.5rem; /* sticky navbar height + announcement bar */
+  --section-px: 0.75rem; /* 12px xs/sm — steps up at md and lg via media queries */
+  --inner-px: 0.75rem; /* mirrors --section-px; used by inner-padding utility */
+  --stroke-width: 1.5;
+}
+
+/* ── Dark Mode (.dark) ──────────────────────────────────────────── */
+
+.dark {
+  /* --- Backgrounds & Foreground --- */
+  --canvas: #222121; /* dark charcoal */
+  --surface: #2e2b27; /* slightly lighter dark — cards, secondary surfaces */
+  --alt: #f6f4f0; /* light gray — opposite of background in dark mode */
+  --ink: #dedddd; /* light gray — primary UI color */
+  --ink-muted: #dedddd95; /* muted — secondary UI color */
+
+  /* --- Feedback --- */
+  --hover: var(--surface);
+  --hover-accent: var(
+    --accent
+  ); /* intentionally opaque — see light mode comment */
+  --hover-alt: #eae9e6;
+  --active-bg: var(--surface);
+  --active-text: var(--canvas);
+  --overlay: color-mix(in oklch, var(--canvas) 80%, transparent);
+
+  /* --- Accent & semantic colors --- */
+  --accent: #9187e8; /* purple — dark mode accent */
+  --info: #5063d8;
+  --success: #2ba08a;
+  --deephaze: #a98db6;
+  --thinking: #8a94d4;
+  --api-status-ok: #63ffa2;
+  --destructive: #ff8834; /* orange — destructive/error actions */
+  --warning: #facc15; /* yellow — warning states */
+
+  /* --- Border & overlays --- */
+  --border: rgba(212, 212, 216, 0.6);
+
+  /* --- Inputs --- */
+  --input-border: rgba(212, 212, 216, 0.06);
+  --input-background: #2e2b27;
+
+  /* --- Charts --- */
+  --grid-chart-color: #dedddd30;
+  --chart-1: var(--info);
+  --chart-2: var(--success);
+  --chart-3: var(--deephaze);
+  --chart-4: var(--thinking);
+  --chart-5: var(--api-status-ok);
+  --chart-6: var(--accent);
+  --chart-7: var(--info);
+  --chart-8: var(--success);
+  --chart-threshold: oklch(44% 0.268 278);
+  --chart-muted: oklch(89% 0 0);
+
+  /* --- Sidebar (inherits from dark overrides above) --- */
+  --sidebar: var(--canvas);
+  --sidebar-foreground: var(--ink);
+  --sidebar-border: var(--border);
+  --sidebar-accent: var(--hover);
+  --sidebar-accent-foreground: var(--ink);
+  --sidebar-ring: var(--ring);
+
+  /* --- Layout --- */
+  --radius: 0rem; /* near-zero — design system uses sharp corners */
+  --header-offset: 5.5rem; /* sticky navbar height + announcement bar */
+  --section-px: 0.75rem; /* 12px xs/sm — steps up at md and lg via media queries */
+  --inner-px: 0.75rem; /* mirrors --section-px; used by inner-padding utility */
+  --stroke-width: 1.5;
+}
+
+/* ── Tailwind Token Bridge ──────────────────────────────────────── */
+
+@theme inline {
+  /* --- Backgrounds & Foreground --- */
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-alt: var(--alt);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+
+  /* --- Feedback --- */
+  --color-hover: var(--hover);
+  --color-hover-accent: var(--hover-accent);
+  --color-hover-alt: var(--hover-alt);
+  --color-active-bg: var(--active-bg);
+  --color-active-text: var(--active-text);
+  --color-overlay: var(--overlay);
+
+  /* --- Accent & semantic state colors --- */
+  --color-accent: var(--accent);
+  --color-info: var(--info);
+  --color-success: var(--success);
+  --color-deephaze: var(--deephaze);
+  --color-thinking: var(--thinking);
+  --color-api-status-ok: var(--api-status-ok);
+  --color-destructive: var(--destructive);
+  --color-error: var(--destructive);
+  --color-warning: var(--warning);
+  --color-brand: var(--info);
+
+  /* --- Structural --- */
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+
+  /* --- Inputs --- */
+  --color-input-border: var(--input-border);
+  --color-input-background: var(--input-background);
+
+  /* --- Charts --- */
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-chart-6: var(--chart-6);
+  --color-chart-7: var(--chart-7);
+  --color-chart-8: var(--chart-8);
+  --color-chart-threshold: var(--chart-threshold);
+  --color-chart-muted: var(--chart-muted);
+  --grid-chart-color: var(--grid-chart-color);
+
+  /* --- Sidebar (dashboard + admin layouts) --- */
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* --- Radius (design system uses sharp corners — values are near-zero) --- */
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  /* --- Typography --- */
+  --font-sans: "NeueMontreal", system-ui, -apple-system, sans-serif;
+  --font-mono: Supply;
+  --font-dot-gothic: "DotGothic16", system-ui, -apple-system, sans-serif;
+  --text-lg: 30px;
+  --text-lg--line-height: 95%;
+  --text-lg--font-weight: 400;
+  --text-md: 20px;
+  --text-md--line-height: 125%;
+  --text-md--font-weight: 400;
+  --text-sm: 16px;
+  --text-sm--line-height: 130%;
+  --text-sm--font-weight: 400;
+  --text-sm--letter-spacing: 0.16px;
+
+  /* --- Animations (registered for Tailwind animate-* utilities) --- */
+  --animate-marquee: marquee var(--duration) infinite linear;
+  --animate-marquee-vertical: marquee-vertical var(--duration) linear infinite;
+  --animate-cell-ripple: cell-ripple var(--duration, 200ms) ease-out none 1
+    var(--delay, 0ms);
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(calc(-100% - var(--gap)));
+    }
+  }
+  @keyframes marquee-vertical {
+    from {
+      transform: translateY(0);
+    }
+    to {
+      transform: translateY(calc(-100% - var(--gap)));
+    }
+  }
+  @keyframes cell-ripple {
+    0% {
+      opacity: 0.4;
+    }
+    50% {
+      opacity: 0.8;
+    }
+    100% {
+      opacity: 0.4;
+    }
+  }
+}
