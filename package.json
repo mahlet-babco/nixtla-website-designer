@@ -63,7 +63,7 @@
     "jspdf": "^4.2.1",
     "jszip": "^3.10.1",
     "lucide-react": "^1.7.0",
-    "marked": "^17.0.4",
+    "marked": "^18.0.2",
     "marked-katex-extension": "^5.1.7",
     "motion": "^12.38.0",
     "nanoid": "^5.1.7",
