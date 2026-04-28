@@ -148,6 +148,7 @@ function AuthGateInner({ children }: { children: ReactNode }) {
   const onboardedRef = useRef(false);
   const [showWelcomeVideo, setShowWelcomeVideo] = useState(false);
   const [checkingProfile, setCheckingProfile] = useState(true);
+  const [needsProfile, setNeedsProfile] = useState(false);
   const [onboardError, setOnboardError] = useState<string | null>(null);
   const retryCountRef = useRef(0);
 
