@@ -314,7 +314,7 @@ function UploadArea({
   onFile,
 }: {
   file: File | null;
-  inputRef: React.RefObject<HTMLInputElement>;
+  inputRef: React.RefObject<HTMLInputElement | null>;
   onFile: (f: File | null) => void;
 }) {
   return (
