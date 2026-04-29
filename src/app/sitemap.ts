@@ -1,9 +1,12 @@
 import dataCustomers from "@/shared/data/stories";
 import type { MetadataRoute } from "next";
 
+export const dynamic = "force-dynamic";
+
 const BASE_URL = "https://www.nixtla.io";
 
 async function getBlogSlugs(): Promise<string[]> {
+  if (!process.env.NEXT_PUBLIC_BLOG_URL) return [];
   try {
     const response = await fetch(`${process.env.NEXT_PUBLIC_BLOG_URL}/api/all`);
 
